@@ -1,0 +1,3482 @@
+{
+  "target_detection": 0.95,
+  "models": {
+    "logreg": {
+      "chosen_threshold": 0.77,
+      "val_curve": [
+        {
+          "threshold": 0.05,
+          "detection_rate": 0.9998324256388772,
+          "false_alarm_rate": 0.21625,
+          "macro_f1": 0.49969143246637043
+        },
+        {
+          "threshold": 0.06,
+          "detection_rate": 0.9998324256388772,
+          "false_alarm_rate": 0.21303571428571427,
+          "macro_f1": 0.5001050260362336
+        },
+        {
+          "threshold": 0.07,
+          "detection_rate": 0.9998324256388772,
+          "false_alarm_rate": 0.2117857142857143,
+          "macro_f1": 0.5002644488053115
+        },
+        {
+          "threshold": 0.08,
+          "detection_rate": 0.9998324256388772,
+          "false_alarm_rate": 0.20964285714285713,
+          "macro_f1": 0.5005354909269194
+        },
+        {
+          "threshold": 0.09,
+          "detection_rate": 0.9998324256388772,
+          "false_alarm_rate": 0.20857142857142857,
+          "macro_f1": 0.5006728947351047
+        },
+        {
+          "threshold": 0.1,
+          "detection_rate": 0.9997486384583159,
+          "false_alarm_rate": 0.20785714285714285,
+          "macro_f1": 0.5007148149619355
+        },
+        {
+          "threshold": 0.11,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.2057142857142857,
+          "macro_f1": 0.5009564472637843
+        },
+        {
+          "threshold": 0.12,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.2055357142857143,
+          "macro_f1": 0.5015022978584169
+        },
+        {
+          "threshold": 0.13,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.20535714285714285,
+          "macro_f1": 0.5015244060788248
+        },
+        {
+          "threshold": 0.14,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.205,
+          "macro_f1": 0.501568627619585
+        },
+        {
+          "threshold": 0.15,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.20464285714285715,
+          "macro_f1": 0.5016128559785034
+        },
+        {
+          "threshold": 0.16,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.2044642857142857,
+          "macro_f1": 0.5016349727216134
+        },
+        {
+          "threshold": 0.17,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.20339285714285715,
+          "macro_f1": 0.5018970375002094
+        },
+        {
+          "threshold": 0.18,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.20339285714285715,
+          "macro_f1": 0.5018970375002094
+        },
+        {
+          "threshold": 0.19,
+          "detection_rate": 0.9995810640971932,
+          "false_alarm_rate": 0.2030357142857143,
+          "macro_f1": 0.5019080245728863
+        },
+        {
+          "threshold": 0.2,
+          "detection_rate": 0.9994972769166317,
+          "false_alarm_rate": 0.2030357142857143,
+          "macro_f1": 0.5018685942514597
+        },
+        {
+          "threshold": 0.21,
+          "detection_rate": 0.999329702555509,
+          "false_alarm_rate": 0.20285714285714285,
+          "macro_f1": 0.5018118104218113
+        },
+        {
+          "threshold": 0.22,
+          "detection_rate": 0.9992459153749477,
+          "false_alarm_rate": 0.2025,
+          "macro_f1": 0.5018165746871981
+        },
+        {
+          "threshold": 0.23,
+          "detection_rate": 0.9992459153749477,
+          "false_alarm_rate": 0.20232142857142857,
+          "macro_f1": 0.5018423574419892
+        },
+        {
+          "threshold": 0.24,
+          "detection_rate": 0.9992459153749477,
+          "false_alarm_rate": 0.20214285714285715,
+          "macro_f1": 0.50186814469548
+        },
+        {
+          "threshold": 0.25,
+          "detection_rate": 0.9989945538332635,
+          "false_alarm_rate": 0.2019642857142857,
+          "macro_f1": 0.5011973416114912
+        },
+        {
+          "threshold": 0.26,
+          "detection_rate": 0.9989945538332635,
+          "false_alarm_rate": 0.2019642857142857,
+          "macro_f1": 0.5011973416114912
+        },
+        {
+          "threshold": 0.27,
+          "detection_rate": 0.9987431922915794,
+          "false_alarm_rate": 0.2017857142857143,
+          "macro_f1": 0.5011501002288223
+        },
+        {
+          "threshold": 0.28,
+          "detection_rate": 0.998659405111018,
+          "false_alarm_rate": 0.20107142857142857,
+          "macro_f1": 0.5012130795910236
+        },
+        {
+          "threshold": 0.29,
+          "detection_rate": 0.998659405111018,
+          "false_alarm_rate": 0.20089285714285715,
+          "macro_f1": 0.5012388695206969
+        },
+        {
+          "threshold": 0.3,
+          "detection_rate": 0.998659405111018,
+          "false_alarm_rate": 0.2007142857142857,
+          "macro_f1": 0.5012646639787114
+        },
+        {
+          "threshold": 0.31,
+          "detection_rate": 0.9985756179304567,
+          "false_alarm_rate": 0.2007142857142857,
+          "macro_f1": 0.5012314056331386
+        },
+        {
+          "threshold": 0.32,
+          "detection_rate": 0.9985756179304567,
+          "false_alarm_rate": 0.2005357142857143,
+          "macro_f1": 0.5012572044029724
+        },
+        {
+          "threshold": 0.33,
+          "detection_rate": 0.9984918307498952,
+          "false_alarm_rate": 0.20017857142857143,
+          "macro_f1": 0.5012655655421154
+        },
+        {
+          "threshold": 0.34,
+          "detection_rate": 0.9984080435693339,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5013698278306659
+        },
+        {
+          "threshold": 0.35,
+          "detection_rate": 0.9983242563887725,
+          "false_alarm_rate": 0.1994642857142857,
+          "macro_f1": 0.5015182613533897
+        },
+        {
+          "threshold": 0.36,
+          "detection_rate": 0.9983242563887725,
+          "false_alarm_rate": 0.1992857142857143,
+          "macro_f1": 0.501544060735674
+        },
+        {
+          "threshold": 0.37,
+          "detection_rate": 0.9980728948470884,
+          "false_alarm_rate": 0.1992857142857143,
+          "macro_f1": 0.501422740984595
+        },
+        {
+          "threshold": 0.38,
+          "detection_rate": 0.9978215333054042,
+          "false_alarm_rate": 0.1992857142857143,
+          "macro_f1": 0.5013103541734375
+        },
+        {
+          "threshold": 0.39,
+          "detection_rate": 0.9975701717637202,
+          "false_alarm_rate": 0.19910714285714284,
+          "macro_f1": 0.5012173633114131
+        },
+        {
+          "threshold": 0.4,
+          "detection_rate": 0.9975701717637202,
+          "false_alarm_rate": 0.19910714285714284,
+          "macro_f1": 0.5012173633114131
+        },
+        {
+          "threshold": 0.41,
+          "detection_rate": 0.9974863845831587,
+          "false_alarm_rate": 0.19892857142857143,
+          "macro_f1": 0.5012098814634005
+        },
+        {
+          "threshold": 0.42,
+          "detection_rate": 0.9969836614997906,
+          "false_alarm_rate": 0.1980357142857143,
+          "macro_f1": 0.4997009211496434
+        },
+        {
+          "threshold": 0.43,
+          "detection_rate": 0.9968160871386678,
+          "false_alarm_rate": 0.19732142857142856,
+          "macro_f1": 0.49976671158037844
+        },
+        {
+          "threshold": 0.44,
+          "detection_rate": 0.9963971512358609,
+          "false_alarm_rate": 0.19678571428571429,
+          "macro_f1": 0.49963667716999566
+        },
+        {
+          "threshold": 0.45,
+          "detection_rate": 0.9960620025136154,
+          "false_alarm_rate": 0.19678571428571429,
+          "macro_f1": 0.4995305292251192
+        },
+        {
+          "threshold": 0.46,
+          "detection_rate": 0.9958106409719313,
+          "false_alarm_rate": 0.19660714285714287,
+          "macro_f1": 0.4988498869943337
+        },
+        {
+          "threshold": 0.47,
+          "detection_rate": 0.9952241307080016,
+          "false_alarm_rate": 0.19589285714285715,
+          "macro_f1": 0.49867679478445215
+        },
+        {
+          "threshold": 0.48,
+          "detection_rate": 0.995056556346879,
+          "false_alarm_rate": 0.1957142857142857,
+          "macro_f1": 0.49862940353081403
+        },
+        {
+          "threshold": 0.49,
+          "detection_rate": 0.994386258902388,
+          "false_alarm_rate": 0.19482142857142856,
+          "macro_f1": 0.4985490874116044
+        },
+        {
+          "threshold": 0.5,
+          "detection_rate": 0.9937997486384583,
+          "false_alarm_rate": 0.19232142857142856,
+          "macro_f1": 0.4986989928889236
+        },
+        {
+          "threshold": 0.51,
+          "detection_rate": 0.9935483870967742,
+          "false_alarm_rate": 0.19089285714285714,
+          "macro_f1": 0.4981922445825863
+        },
+        {
+          "threshold": 0.52,
+          "detection_rate": 0.9927943024717218,
+          "false_alarm_rate": 0.18946428571428572,
+          "macro_f1": 0.49687693433216457
+        },
+        {
+          "threshold": 0.53,
+          "detection_rate": 0.992626728110599,
+          "false_alarm_rate": 0.18767857142857142,
+          "macro_f1": 0.4961570835310319
+        },
+        {
+          "threshold": 0.54,
+          "detection_rate": 0.9921240050272309,
+          "false_alarm_rate": 0.18482142857142858,
+          "macro_f1": 0.496423568116641
+        },
+        {
+          "threshold": 0.55,
+          "detection_rate": 0.9916212819438626,
+          "false_alarm_rate": 0.18392857142857144,
+          "macro_f1": 0.4963101376497995
+        },
+        {
+          "threshold": 0.56,
+          "detection_rate": 0.9907834101382489,
+          "false_alarm_rate": 0.1825,
+          "macro_f1": 0.49632322315999994
+        },
+        {
+          "threshold": 0.57,
+          "detection_rate": 0.9904482614160034,
+          "false_alarm_rate": 0.18125,
+          "macro_f1": 0.4963418305489724
+        },
+        {
+          "threshold": 0.58,
+          "detection_rate": 0.9896103896103896,
+          "false_alarm_rate": 0.17785714285714285,
+          "macro_f1": 0.4965288056142227
+        },
+        {
+          "threshold": 0.59,
+          "detection_rate": 0.9887725178047758,
+          "false_alarm_rate": 0.17535714285714285,
+          "macro_f1": 0.49658358326323465
+        },
+        {
+          "threshold": 0.6,
+          "detection_rate": 0.9871805613741098,
+          "false_alarm_rate": 0.1719642857142857,
+          "macro_f1": 0.4955071443332512
+        },
+        {
+          "threshold": 0.61,
+          "detection_rate": 0.9858399664851277,
+          "false_alarm_rate": 0.16892857142857143,
+          "macro_f1": 0.4953465592341595
+        },
+        {
+          "threshold": 0.62,
+          "detection_rate": 0.985002094679514,
+          "false_alarm_rate": 0.16482142857142856,
+          "macro_f1": 0.4956167546641578
+        },
+        {
+          "threshold": 0.63,
+          "detection_rate": 0.9840804356933389,
+          "false_alarm_rate": 0.16053571428571428,
+          "macro_f1": 0.4959852331916088
+        },
+        {
+          "threshold": 0.64,
+          "detection_rate": 0.9829912023460411,
+          "false_alarm_rate": 0.1575,
+          "macro_f1": 0.4959819970805953
+        },
+        {
+          "threshold": 0.65,
+          "detection_rate": 0.981399245915375,
+          "false_alarm_rate": 0.15428571428571428,
+          "macro_f1": 0.49510850755329344
+        },
+        {
+          "threshold": 0.66,
+          "detection_rate": 0.9793045664013406,
+          "false_alarm_rate": 0.15196428571428572,
+          "macro_f1": 0.49462819300502475
+        },
+        {
+          "threshold": 0.67,
+          "detection_rate": 0.9781315458734814,
+          "false_alarm_rate": 0.14839285714285713,
+          "macro_f1": 0.4946082303107544
+        },
+        {
+          "threshold": 0.68,
+          "detection_rate": 0.9763720150816925,
+          "false_alarm_rate": 0.14410714285714285,
+          "macro_f1": 0.4944561047848167
+        },
+        {
+          "threshold": 0.69,
+          "detection_rate": 0.9745286971093423,
+          "false_alarm_rate": 0.14017857142857143,
+          "macro_f1": 0.4940702102194116
+        },
+        {
+          "threshold": 0.7,
+          "detection_rate": 0.9729367406786762,
+          "false_alarm_rate": 0.1355357142857143,
+          "macro_f1": 0.4941262760501936
+        },
+        {
+          "threshold": 0.71,
+          "detection_rate": 0.9700879765395894,
+          "false_alarm_rate": 0.13053571428571428,
+          "macro_f1": 0.49334914121826196
+        },
+        {
+          "threshold": 0.72,
+          "detection_rate": 0.9674067867616255,
+          "false_alarm_rate": 0.12535714285714286,
+          "macro_f1": 0.49280378681024095
+        },
+        {
+          "threshold": 0.73,
+          "detection_rate": 0.9647255969836614,
+          "false_alarm_rate": 0.12089285714285715,
+          "macro_f1": 0.4921514237923909
+        },
+        {
+          "threshold": 0.74,
+          "detection_rate": 0.9620444072056975,
+          "false_alarm_rate": 0.11642857142857142,
+          "macro_f1": 0.49147085283967645
+        },
+        {
+          "threshold": 0.75,
+          "detection_rate": 0.9593632174277336,
+          "false_alarm_rate": 0.11053571428571428,
+          "macro_f1": 0.4904311141789641
+        },
+        {
+          "threshold": 0.76,
+          "detection_rate": 0.95609551738584,
+          "false_alarm_rate": 0.10625,
+          "macro_f1": 0.48946959104530896
+        },
+        {
+          "threshold": 0.77,
+          "detection_rate": 0.9525764558022622,
+          "false_alarm_rate": 0.10125,
+          "macro_f1": 0.48829421551579566
+        },
+        {
+          "threshold": 0.78,
+          "detection_rate": 0.9496439044826142,
+          "false_alarm_rate": 0.09589285714285714,
+          "macro_f1": 0.48816939603020104
+        },
+        {
+          "threshold": 0.79,
+          "detection_rate": 0.9452031839128613,
+          "false_alarm_rate": 0.09107142857142857,
+          "macro_f1": 0.4853159900734553
+        },
+        {
+          "threshold": 0.8,
+          "detection_rate": 0.9422706325932132,
+          "false_alarm_rate": 0.08464285714285714,
+          "macro_f1": 0.4846042574199694
+        },
+        {
+          "threshold": 0.81,
+          "detection_rate": 0.9375785504817763,
+          "false_alarm_rate": 0.07910714285714286,
+          "macro_f1": 0.4826172721793669
+        },
+        {
+          "threshold": 0.82,
+          "detection_rate": 0.9318810222036028,
+          "false_alarm_rate": 0.07410714285714286,
+          "macro_f1": 0.4806112064421361
+        },
+        {
+          "threshold": 0.83,
+          "detection_rate": 0.9269375785504818,
+          "false_alarm_rate": 0.06714285714285714,
+          "macro_f1": 0.47942993030030356
+        },
+        {
+          "threshold": 0.84,
+          "detection_rate": 0.9193129451193968,
+          "false_alarm_rate": 0.062142857142857146,
+          "macro_f1": 0.4761464519130147
+        },
+        {
+          "threshold": 0.85,
+          "detection_rate": 0.91219103477168,
+          "false_alarm_rate": 0.057678571428571426,
+          "macro_f1": 0.4723678718891394
+        },
+        {
+          "threshold": 0.86,
+          "detection_rate": 0.9056556346878928,
+          "false_alarm_rate": 0.05392857142857143,
+          "macro_f1": 0.46992239655762236
+        },
+        {
+          "threshold": 0.87,
+          "detection_rate": 0.8977796397151235,
+          "false_alarm_rate": 0.048214285714285716,
+          "macro_f1": 0.4671506942134103
+        },
+        {
+          "threshold": 0.88,
+          "detection_rate": 0.8886468370339338,
+          "false_alarm_rate": 0.0425,
+          "macro_f1": 0.46331127175403025
+        },
+        {
+          "threshold": 0.89,
+          "detection_rate": 0.8779220779220779,
+          "false_alarm_rate": 0.03589285714285714,
+          "macro_f1": 0.460197293022245
+        },
+        {
+          "threshold": 0.9,
+          "detection_rate": 0.8667783829074152,
+          "false_alarm_rate": 0.03125,
+          "macro_f1": 0.4525488027044521
+        },
+        {
+          "threshold": 0.91,
+          "detection_rate": 0.8537075827398408,
+          "false_alarm_rate": 0.02642857142857143,
+          "macro_f1": 0.44414399514357517
+        },
+        {
+          "threshold": 0.92,
+          "detection_rate": 0.8422287390029326,
+          "false_alarm_rate": 0.023392857142857142,
+          "macro_f1": 0.43754996463633483
+        },
+        {
+          "threshold": 0.93,
+          "detection_rate": 0.8297444490992878,
+          "false_alarm_rate": 0.019642857142857142,
+          "macro_f1": 0.4305222515366866
+        },
+        {
+          "threshold": 0.94,
+          "detection_rate": 0.8165060745705907,
+          "false_alarm_rate": 0.0175,
+          "macro_f1": 0.42394825942940806
+        },
+        {
+          "threshold": 0.95,
+          "detection_rate": 0.7994134897360704,
+          "false_alarm_rate": 0.015,
+          "macro_f1": 0.4092901404790036
+        },
+        {
+          "threshold": 0.96,
+          "detection_rate": 0.7810640971931294,
+          "false_alarm_rate": 0.013571428571428571,
+          "macro_f1": 0.39543503346173364
+        },
+        {
+          "threshold": 0.97,
+          "detection_rate": 0.7569333891914537,
+          "false_alarm_rate": 0.009642857142857142,
+          "macro_f1": 0.3728650521650739
+        },
+        {
+          "threshold": 0.98,
+          "detection_rate": 0.7112693757855049,
+          "false_alarm_rate": 0.006071428571428571,
+          "macro_f1": 0.3339079469407532
+        },
+        {
+          "threshold": 0.99,
+          "detection_rate": 0.6550481776288228,
+          "false_alarm_rate": 0.0023214285714285715,
+          "macro_f1": 0.3037795735101919
+        }
+      ],
+      "test_curve": [
+        {
+          "threshold": 0.05,
+          "detection_rate": 0.9998897026383129,
+          "false_alarm_rate": 0.44856756756756755,
+          "macro_f1": 0.4241030197543293
+        },
+        {
+          "threshold": 0.06,
+          "detection_rate": 0.9998676431659754,
+          "false_alarm_rate": 0.44491891891891894,
+          "macro_f1": 0.4249222354410537
+        },
+        {
+          "threshold": 0.07,
+          "detection_rate": 0.9998676431659754,
+          "false_alarm_rate": 0.441972972972973,
+          "macro_f1": 0.425557226545424
+        },
+        {
+          "threshold": 0.08,
+          "detection_rate": 0.9998235242213006,
+          "false_alarm_rate": 0.43951351351351353,
+          "macro_f1": 0.4260578624295864
+        },
+        {
+          "threshold": 0.09,
+          "detection_rate": 0.9998235242213006,
+          "false_alarm_rate": 0.43764864864864866,
+          "macro_f1": 0.4264586044639424
+        },
+        {
+          "threshold": 0.1,
+          "detection_rate": 0.9998014647489633,
+          "false_alarm_rate": 0.43610810810810813,
+          "macro_f1": 0.4269096037154128
+        },
+        {
+          "threshold": 0.11,
+          "detection_rate": 0.9997132268596135,
+          "false_alarm_rate": 0.43472972972972973,
+          "macro_f1": 0.42716359467210074
+        },
+        {
+          "threshold": 0.12,
+          "detection_rate": 0.9996249889702639,
+          "false_alarm_rate": 0.4332162162162162,
+          "macro_f1": 0.4274652306011224
+        },
+        {
+          "threshold": 0.13,
+          "detection_rate": 0.9996249889702639,
+          "false_alarm_rate": 0.43243243243243246,
+          "macro_f1": 0.42762012256668597
+        },
+        {
+          "threshold": 0.14,
+          "detection_rate": 0.999580870025589,
+          "false_alarm_rate": 0.43102702702702705,
+          "macro_f1": 0.4278652137040975
+        },
+        {
+          "threshold": 0.15,
+          "detection_rate": 0.9993602753022147,
+          "false_alarm_rate": 0.42986486486486486,
+          "macro_f1": 0.4280975008362846
+        },
+        {
+          "threshold": 0.16,
+          "detection_rate": 0.9992279184681903,
+          "false_alarm_rate": 0.4291621621621622,
+          "macro_f1": 0.4282309725738437
+        },
+        {
+          "threshold": 0.17,
+          "detection_rate": 0.9991176211065032,
+          "false_alarm_rate": 0.4284054054054054,
+          "macro_f1": 0.42837348419244947
+        },
+        {
+          "threshold": 0.18,
+          "detection_rate": 0.9989411453278038,
+          "false_alarm_rate": 0.4279459459459459,
+          "macro_f1": 0.42843370614089993
+        },
+        {
+          "threshold": 0.19,
+          "detection_rate": 0.9986764316597547,
+          "false_alarm_rate": 0.42705405405405406,
+          "macro_f1": 0.42852114281807224
+        },
+        {
+          "threshold": 0.2,
+          "detection_rate": 0.998588193770405,
+          "false_alarm_rate": 0.4266216216216216,
+          "macro_f1": 0.42862856925923865
+        },
+        {
+          "threshold": 0.21,
+          "detection_rate": 0.9984117179917057,
+          "false_alarm_rate": 0.42624324324324325,
+          "macro_f1": 0.4286747052303058
+        },
+        {
+          "threshold": 0.22,
+          "detection_rate": 0.9983234801023559,
+          "false_alarm_rate": 0.4254054054054054,
+          "macro_f1": 0.4288090071014195
+        },
+        {
+          "threshold": 0.23,
+          "detection_rate": 0.9981911232683314,
+          "false_alarm_rate": 0.425,
+          "macro_f1": 0.428875116777657
+        },
+        {
+          "threshold": 0.24,
+          "detection_rate": 0.9979264096002823,
+          "false_alarm_rate": 0.4247567567567568,
+          "macro_f1": 0.42887738078677684
+        },
+        {
+          "threshold": 0.25,
+          "detection_rate": 0.9978161122385952,
+          "false_alarm_rate": 0.4243243243243243,
+          "macro_f1": 0.42905356206476297
+        },
+        {
+          "threshold": 0.26,
+          "detection_rate": 0.9977058148769081,
+          "false_alarm_rate": 0.42408108108108106,
+          "macro_f1": 0.42905778585067295
+        },
+        {
+          "threshold": 0.27,
+          "detection_rate": 0.9975734580428837,
+          "false_alarm_rate": 0.4238108108108108,
+          "macro_f1": 0.4290862984788986
+        },
+        {
+          "threshold": 0.28,
+          "detection_rate": 0.9974190417365216,
+          "false_alarm_rate": 0.42364864864864865,
+          "macro_f1": 0.4290986191460854
+        },
+        {
+          "threshold": 0.29,
+          "detection_rate": 0.9971984470131474,
+          "false_alarm_rate": 0.4232162162162162,
+          "macro_f1": 0.42912879102738677
+        },
+        {
+          "threshold": 0.3,
+          "detection_rate": 0.9969999117621107,
+          "false_alarm_rate": 0.42302702702702705,
+          "macro_f1": 0.4291290126013333
+        },
+        {
+          "threshold": 0.31,
+          "detection_rate": 0.9968896144004236,
+          "false_alarm_rate": 0.42262162162162165,
+          "macro_f1": 0.42919555893126454
+        },
+        {
+          "threshold": 0.32,
+          "detection_rate": 0.9967351980940616,
+          "false_alarm_rate": 0.4222162162162162,
+          "macro_f1": 0.4292100402983248
+        },
+        {
+          "threshold": 0.33,
+          "detection_rate": 0.99649254389835,
+          "false_alarm_rate": 0.4218918918918919,
+          "macro_f1": 0.42920049765677276
+        },
+        {
+          "threshold": 0.34,
+          "detection_rate": 0.9962057707579635,
+          "false_alarm_rate": 0.4213513513513514,
+          "macro_f1": 0.42922333279026975
+        },
+        {
+          "threshold": 0.35,
+          "detection_rate": 0.9959851760345892,
+          "false_alarm_rate": 0.42121621621621624,
+          "macro_f1": 0.42920841343101596
+        },
+        {
+          "threshold": 0.36,
+          "detection_rate": 0.9957866407835525,
+          "false_alarm_rate": 0.42105405405405405,
+          "macro_f1": 0.4292052940693215
+        },
+        {
+          "threshold": 0.37,
+          "detection_rate": 0.9956542839495279,
+          "false_alarm_rate": 0.4208108108108108,
+          "macro_f1": 0.42934198805423873
+        },
+        {
+          "threshold": 0.38,
+          "detection_rate": 0.9952572134474543,
+          "false_alarm_rate": 0.4204054054054054,
+          "macro_f1": 0.42930479759343765
+        },
+        {
+          "threshold": 0.39,
+          "detection_rate": 0.9949924997794053,
+          "false_alarm_rate": 0.4198918918918919,
+          "macro_f1": 0.4293424089122406
+        },
+        {
+          "threshold": 0.4,
+          "detection_rate": 0.9944189534986323,
+          "false_alarm_rate": 0.4195135135135135,
+          "macro_f1": 0.4292543744868995
+        },
+        {
+          "threshold": 0.41,
+          "detection_rate": 0.9942865966646078,
+          "false_alarm_rate": 0.41921621621621624,
+          "macro_f1": 0.42927846897552646
+        },
+        {
+          "threshold": 0.42,
+          "detection_rate": 0.9939557045795464,
+          "false_alarm_rate": 0.4187297297297297,
+          "macro_f1": 0.4292675518791305
+        },
+        {
+          "threshold": 0.43,
+          "detection_rate": 0.9936248124944851,
+          "false_alarm_rate": 0.4175405405405405,
+          "macro_f1": 0.429367716462825
+        },
+        {
+          "threshold": 0.44,
+          "detection_rate": 0.9934042177711109,
+          "false_alarm_rate": 0.4165675675675676,
+          "macro_f1": 0.42944885877105465
+        },
+        {
+          "threshold": 0.45,
+          "detection_rate": 0.9932718609370864,
+          "false_alarm_rate": 0.4160810810810811,
+          "macro_f1": 0.42948039647093667
+        },
+        {
+          "threshold": 0.46,
+          "detection_rate": 0.9927644930733257,
+          "false_alarm_rate": 0.4153783783783784,
+          "macro_f1": 0.42944237472056973
+        },
+        {
+          "threshold": 0.47,
+          "detection_rate": 0.992257125209565,
+          "false_alarm_rate": 0.4142972972972973,
+          "macro_f1": 0.4294832902610225
+        },
+        {
+          "threshold": 0.48,
+          "detection_rate": 0.9921468278478779,
+          "false_alarm_rate": 0.412972972972973,
+          "macro_f1": 0.42963364585838437
+        },
+        {
+          "threshold": 0.49,
+          "detection_rate": 0.9917056384011295,
+          "false_alarm_rate": 0.4121351351351351,
+          "macro_f1": 0.42959543101297415
+        },
+        {
+          "threshold": 0.5,
+          "detection_rate": 0.9909556163416571,
+          "false_alarm_rate": 0.4115945945945946,
+          "macro_f1": 0.42948443758063987
+        },
+        {
+          "threshold": 0.51,
+          "detection_rate": 0.990117356392835,
+          "false_alarm_rate": 0.4107027027027027,
+          "macro_f1": 0.42936097175008425
+        },
+        {
+          "threshold": 0.52,
+          "detection_rate": 0.9895438101120622,
+          "false_alarm_rate": 0.40983783783783784,
+          "macro_f1": 0.42930624383173643
+        },
+        {
+          "threshold": 0.53,
+          "detection_rate": 0.988749669107915,
+          "false_alarm_rate": 0.40786486486486484,
+          "macro_f1": 0.42936986215740613
+        },
+        {
+          "threshold": 0.54,
+          "detection_rate": 0.98802170652078,
+          "false_alarm_rate": 0.40683783783783783,
+          "macro_f1": 0.42931294160448524
+        },
+        {
+          "threshold": 0.55,
+          "detection_rate": 0.986918732903909,
+          "false_alarm_rate": 0.40559459459459457,
+          "macro_f1": 0.4288249452664502
+        },
+        {
+          "threshold": 0.56,
+          "detection_rate": 0.9862128297891114,
+          "false_alarm_rate": 0.40243243243243243,
+          "macro_f1": 0.42906878803799636
+        },
+        {
+          "threshold": 0.57,
+          "detection_rate": 0.9855951645636636,
+          "false_alarm_rate": 0.40016216216216216,
+          "macro_f1": 0.42917307255345805
+        },
+        {
+          "threshold": 0.58,
+          "detection_rate": 0.9847348451425042,
+          "false_alarm_rate": 0.3978108108108108,
+          "macro_f1": 0.42921368867015686
+        },
+        {
+          "threshold": 0.59,
+          "detection_rate": 0.983940704138357,
+          "false_alarm_rate": 0.39516216216216216,
+          "macro_f1": 0.4293271473918174
+        },
+        {
+          "threshold": 0.6,
+          "detection_rate": 0.9824627194917498,
+          "false_alarm_rate": 0.39197297297297296,
+          "macro_f1": 0.42931546483097377
+        },
+        {
+          "threshold": 0.61,
+          "detection_rate": 0.9812494485131915,
+          "false_alarm_rate": 0.3881081081081081,
+          "macro_f1": 0.42951461332642327
+        },
+        {
+          "threshold": 0.62,
+          "detection_rate": 0.9795508691432101,
+          "false_alarm_rate": 0.3853783783783784,
+          "macro_f1": 0.42931967230867124
+        },
+        {
+          "threshold": 0.63,
+          "detection_rate": 0.977874349245566,
+          "false_alarm_rate": 0.3812972972972973,
+          "macro_f1": 0.4293262499658139
+        },
+        {
+          "threshold": 0.64,
+          "detection_rate": 0.9761316509309097,
+          "false_alarm_rate": 0.3765945945945946,
+          "macro_f1": 0.4291170813673356
+        },
+        {
+          "threshold": 0.65,
+          "detection_rate": 0.974102179475867,
+          "false_alarm_rate": 0.370972972972973,
+          "macro_f1": 0.42921151953211084
+        },
+        {
+          "threshold": 0.66,
+          "detection_rate": 0.9720947674931616,
+          "false_alarm_rate": 0.364972972972973,
+          "macro_f1": 0.4293586067425038
+        },
+        {
+          "threshold": 0.67,
+          "detection_rate": 0.969557928174358,
+          "false_alarm_rate": 0.35967567567567565,
+          "macro_f1": 0.42915991784597296
+        },
+        {
+          "threshold": 0.68,
+          "detection_rate": 0.9668004941321804,
+          "false_alarm_rate": 0.3527837837837838,
+          "macro_f1": 0.4291501917516878
+        },
+        {
+          "threshold": 0.69,
+          "detection_rate": 0.963954822200653,
+          "false_alarm_rate": 0.3449189189189189,
+          "macro_f1": 0.4292376424876106
+        },
+        {
+          "threshold": 0.7,
+          "detection_rate": 0.9611973881584752,
+          "false_alarm_rate": 0.33713513513513516,
+          "macro_f1": 0.4293025127688905
+        },
+        {
+          "threshold": 0.71,
+          "detection_rate": 0.958307597282273,
+          "false_alarm_rate": 0.3297027027027027,
+          "macro_f1": 0.42928822219083773
+        },
+        {
+          "threshold": 0.72,
+          "detection_rate": 0.9548442601252978,
+          "false_alarm_rate": 0.320027027027027,
+          "macro_f1": 0.4293234958966603
+        },
+        {
+          "threshold": 0.73,
+          "detection_rate": 0.9516897555810465,
+          "false_alarm_rate": 0.3108108108108108,
+          "macro_f1": 0.42947608140242427
+        },
+        {
+          "threshold": 0.74,
+          "detection_rate": 0.94789552633901,
+          "false_alarm_rate": 0.3003243243243243,
+          "macro_f1": 0.4295453205755259
+        },
+        {
+          "threshold": 0.75,
+          "detection_rate": 0.9442557134033354,
+          "false_alarm_rate": 0.29005405405405404,
+          "macro_f1": 0.4295161150785982
+        },
+        {
+          "threshold": 0.76,
+          "detection_rate": 0.9404614841612988,
+          "false_alarm_rate": 0.27994594594594596,
+          "macro_f1": 0.42945225149266986
+        },
+        {
+          "threshold": 0.77,
+          "detection_rate": 0.9368437306979617,
+          "false_alarm_rate": 0.2682702702702703,
+          "macro_f1": 0.4296682053962556
+        },
+        {
+          "threshold": 0.78,
+          "detection_rate": 0.9327186093708638,
+          "false_alarm_rate": 0.2568378378378378,
+          "macro_f1": 0.4297386542031469
+        },
+        {
+          "threshold": 0.79,
+          "detection_rate": 0.9288140827671402,
+          "false_alarm_rate": 0.245,
+          "macro_f1": 0.42986434246715116
+        },
+        {
+          "threshold": 0.8,
+          "detection_rate": 0.9248654372187417,
+          "false_alarm_rate": 0.23294594594594595,
+          "macro_f1": 0.4299730030871916
+        },
+        {
+          "threshold": 0.81,
+          "detection_rate": 0.9198138180534722,
+          "false_alarm_rate": 0.2202162162162162,
+          "macro_f1": 0.42971865850905494
+        },
+        {
+          "threshold": 0.82,
+          "detection_rate": 0.9150710315009265,
+          "false_alarm_rate": 0.20564864864864865,
+          "macro_f1": 0.4298972331547847
+        },
+        {
+          "threshold": 0.83,
+          "detection_rate": 0.9110120885908409,
+          "false_alarm_rate": 0.19275675675675677,
+          "macro_f1": 0.43022641058346556
+        },
+        {
+          "threshold": 0.84,
+          "detection_rate": 0.9046810200300008,
+          "false_alarm_rate": 0.1780810810810811,
+          "macro_f1": 0.42951265756104845
+        },
+        {
+          "threshold": 0.85,
+          "detection_rate": 0.8990779140562958,
+          "false_alarm_rate": 0.16367567567567567,
+          "macro_f1": 0.4288750397346181
+        },
+        {
+          "threshold": 0.86,
+          "detection_rate": 0.8917982881849467,
+          "false_alarm_rate": 0.1501891891891892,
+          "macro_f1": 0.42815889258744777
+        },
+        {
+          "threshold": 0.87,
+          "detection_rate": 0.8846951380922968,
+          "false_alarm_rate": 0.13618918918918918,
+          "macro_f1": 0.42746820062474133
+        },
+        {
+          "threshold": 0.88,
+          "detection_rate": 0.8773713932762728,
+          "false_alarm_rate": 0.12191891891891891,
+          "macro_f1": 0.4267121209435554
+        },
+        {
+          "threshold": 0.89,
+          "detection_rate": 0.8690549722050649,
+          "false_alarm_rate": 0.10810810810810811,
+          "macro_f1": 0.4257265573057187
+        },
+        {
+          "threshold": 0.9,
+          "detection_rate": 0.8601208859084091,
+          "false_alarm_rate": 0.09478378378378378,
+          "macro_f1": 0.42444527704703683
+        },
+        {
+          "threshold": 0.91,
+          "detection_rate": 0.8509882643607165,
+          "false_alarm_rate": 0.08094594594594595,
+          "macro_f1": 0.4222782566928422
+        },
+        {
+          "threshold": 0.92,
+          "detection_rate": 0.8401570634430424,
+          "false_alarm_rate": 0.0675135135135135,
+          "macro_f1": 0.41947465802314243
+        },
+        {
+          "threshold": 0.93,
+          "detection_rate": 0.8293920409423806,
+          "false_alarm_rate": 0.0564054054054054,
+          "macro_f1": 0.41837232447051287
+        },
+        {
+          "threshold": 0.94,
+          "detection_rate": 0.8160901791229154,
+          "false_alarm_rate": 0.046513513513513516,
+          "macro_f1": 0.4162463579937176
+        },
+        {
+          "threshold": 0.95,
+          "detection_rate": 0.8006485484867202,
+          "false_alarm_rate": 0.03664864864864865,
+          "macro_f1": 0.4103008021402642
+        },
+        {
+          "threshold": 0.96,
+          "detection_rate": 0.7832877437571694,
+          "false_alarm_rate": 0.027702702702702704,
+          "macro_f1": 0.4013406025893326
+        },
+        {
+          "threshold": 0.97,
+          "detection_rate": 0.7604782493602753,
+          "false_alarm_rate": 0.01924324324324324,
+          "macro_f1": 0.3822957841831734
+        },
+        {
+          "threshold": 0.98,
+          "detection_rate": 0.7202417718168181,
+          "false_alarm_rate": 0.010108108108108109,
+          "macro_f1": 0.344107489520527
+        },
+        {
+          "threshold": 0.99,
+          "detection_rate": 0.6673431571516809,
+          "false_alarm_rate": 0.0033243243243243244,
+          "macro_f1": 0.31667481811769715
+        }
+      ],
+      "test_default": {
+        "macro_f1": 0.42938647729442625,
+        "detection_rate": 0.9870510897379334,
+        "false_alarm_rate": 0.40624324324324323,
+        "accuracy": 0.6812660933780305
+      },
+      "test_at_chosen": {
+        "macro_f1": 0.4296682053962556,
+        "detection_rate": 0.9368437306979617,
+        "false_alarm_rate": 0.2682702702702703,
+        "accuracy": 0.7186270222999562
+      }
+    },
+    "mlp": {
+      "chosen_threshold": 0.73,
+      "val_curve": [
+        {
+          "threshold": 0.05,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.2019642857142857,
+          "macro_f1": 0.5694593099558667
+        },
+        {
+          "threshold": 0.06,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.2017857142857143,
+          "macro_f1": 0.5694857355018716
+        },
+        {
+          "threshold": 0.07,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20125,
+          "macro_f1": 0.5696233824333022
+        },
+        {
+          "threshold": 0.08,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20107142857142857,
+          "macro_f1": 0.5696457889708353
+        },
+        {
+          "threshold": 0.09,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.2007142857142857,
+          "macro_f1": 0.5697574331905971
+        },
+        {
+          "threshold": 0.1,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.2005357142857143,
+          "macro_f1": 0.5697806299509697
+        },
+        {
+          "threshold": 0.11,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.2005357142857143,
+          "macro_f1": 0.5697806299509697
+        },
+        {
+          "threshold": 0.12,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20017857142857143,
+          "macro_f1": 0.5698335055084047
+        },
+        {
+          "threshold": 0.13,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20017857142857143,
+          "macro_f1": 0.5698335055084047
+        },
+        {
+          "threshold": 0.14,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20017857142857143,
+          "macro_f1": 0.5698335055084047
+        },
+        {
+          "threshold": 0.15,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20017857142857143,
+          "macro_f1": 0.5698335055084047
+        },
+        {
+          "threshold": 0.16,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20017857142857143,
+          "macro_f1": 0.5698335055084047
+        },
+        {
+          "threshold": 0.17,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20017857142857143,
+          "macro_f1": 0.5698335055084047
+        },
+        {
+          "threshold": 0.18,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20017857142857143,
+          "macro_f1": 0.5698335055084047
+        },
+        {
+          "threshold": 0.19,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.20017857142857143,
+          "macro_f1": 0.5698015669083818
+        },
+        {
+          "threshold": 0.2,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5698239619860506
+        },
+        {
+          "threshold": 0.21,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5698239619860506
+        },
+        {
+          "threshold": 0.22,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5698239619860506
+        },
+        {
+          "threshold": 0.23,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5698239619860506
+        },
+        {
+          "threshold": 0.24,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5698239619860506
+        },
+        {
+          "threshold": 0.25,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5698239619860506
+        },
+        {
+          "threshold": 0.26,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5698239619860506
+        },
+        {
+          "threshold": 0.27,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5698239619860506
+        },
+        {
+          "threshold": 0.28,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5698239619860506
+        },
+        {
+          "threshold": 0.29,
+          "detection_rate": 0.9998324256388772,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5697859839013799
+        },
+        {
+          "threshold": 0.3,
+          "detection_rate": 0.9998324256388772,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5697859839013799
+        },
+        {
+          "threshold": 0.31,
+          "detection_rate": 0.9998324256388772,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5697859839013799
+        },
+        {
+          "threshold": 0.32,
+          "detection_rate": 0.9995810640971932,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5696719820758588
+        },
+        {
+          "threshold": 0.33,
+          "detection_rate": 0.9992459153749477,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5695198216302411
+        },
+        {
+          "threshold": 0.34,
+          "detection_rate": 0.9991621281943862,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.5694817532408077
+        },
+        {
+          "threshold": 0.35,
+          "detection_rate": 0.9991621281943862,
+          "false_alarm_rate": 0.19910714285714284,
+          "macro_f1": 0.5696138637055944
+        },
+        {
+          "threshold": 0.36,
+          "detection_rate": 0.9991621281943862,
+          "false_alarm_rate": 0.19892857142857143,
+          "macro_f1": 0.5696362476339351
+        },
+        {
+          "threshold": 0.37,
+          "detection_rate": 0.9991621281943862,
+          "false_alarm_rate": 0.19875,
+          "macro_f1": 0.5696626816710207
+        },
+        {
+          "threshold": 0.38,
+          "detection_rate": 0.9989107666527022,
+          "false_alarm_rate": 0.1982142857142857,
+          "macro_f1": 0.5696724313161046
+        },
+        {
+          "threshold": 0.39,
+          "detection_rate": 0.9984080435693339,
+          "false_alarm_rate": 0.19678571428571429,
+          "macro_f1": 0.5696550535133124
+        },
+        {
+          "threshold": 0.4,
+          "detection_rate": 0.9983242563887725,
+          "false_alarm_rate": 0.19642857142857142,
+          "macro_f1": 0.5696697645402964
+        },
+        {
+          "threshold": 0.41,
+          "detection_rate": 0.9981566820276497,
+          "false_alarm_rate": 0.19589285714285715,
+          "macro_f1": 0.5696726843534207
+        },
+        {
+          "threshold": 0.42,
+          "detection_rate": 0.997989107666527,
+          "false_alarm_rate": 0.19517857142857142,
+          "macro_f1": 0.5697471192306548
+        },
+        {
+          "threshold": 0.43,
+          "detection_rate": 0.9979053204859657,
+          "false_alarm_rate": 0.19392857142857142,
+          "macro_f1": 0.5698944454802018
+        },
+        {
+          "threshold": 0.44,
+          "detection_rate": 0.9978215333054042,
+          "false_alarm_rate": 0.1925,
+          "macro_f1": 0.5700685216515231
+        },
+        {
+          "threshold": 0.45,
+          "detection_rate": 0.9974025974025974,
+          "false_alarm_rate": 0.18964285714285714,
+          "macro_f1": 0.5702976548520806
+        },
+        {
+          "threshold": 0.46,
+          "detection_rate": 0.9970674486803519,
+          "false_alarm_rate": 0.18875,
+          "macro_f1": 0.5702767549983154
+        },
+        {
+          "threshold": 0.47,
+          "detection_rate": 0.9968998743192291,
+          "false_alarm_rate": 0.18821428571428572,
+          "macro_f1": 0.5702795533966597
+        },
+        {
+          "threshold": 0.48,
+          "detection_rate": 0.9964809384164223,
+          "false_alarm_rate": 0.18642857142857142,
+          "macro_f1": 0.5703486041608139
+        },
+        {
+          "threshold": 0.49,
+          "detection_rate": 0.9958944281524926,
+          "false_alarm_rate": 0.18428571428571427,
+          "macro_f1": 0.570393268362553
+        },
+        {
+          "threshold": 0.5,
+          "detection_rate": 0.9953079178885631,
+          "false_alarm_rate": 0.18142857142857144,
+          "macro_f1": 0.5705951182386615
+        },
+        {
+          "threshold": 0.51,
+          "detection_rate": 0.9948889819857561,
+          "false_alarm_rate": 0.18,
+          "macro_f1": 0.5706145621509873
+        },
+        {
+          "threshold": 0.52,
+          "detection_rate": 0.993967322999581,
+          "false_alarm_rate": 0.1780357142857143,
+          "macro_f1": 0.5705258870271526
+        },
+        {
+          "threshold": 0.53,
+          "detection_rate": 0.9931294511939673,
+          "false_alarm_rate": 0.1757142857142857,
+          "macro_f1": 0.5704775049764089
+        },
+        {
+          "threshold": 0.54,
+          "detection_rate": 0.992626728110599,
+          "false_alarm_rate": 0.17339285714285715,
+          "macro_f1": 0.5705857034172342
+        },
+        {
+          "threshold": 0.55,
+          "detection_rate": 0.9912861332216171,
+          "false_alarm_rate": 0.16892857142857143,
+          "macro_f1": 0.5706686323864507
+        },
+        {
+          "threshold": 0.56,
+          "detection_rate": 0.9903644742354419,
+          "false_alarm_rate": 0.16464285714285715,
+          "macro_f1": 0.5701697690692084
+        },
+        {
+          "threshold": 0.57,
+          "detection_rate": 0.9895266024298283,
+          "false_alarm_rate": 0.16,
+          "macro_f1": 0.5704693431593093
+        },
+        {
+          "threshold": 0.58,
+          "detection_rate": 0.9886887306242145,
+          "false_alarm_rate": 0.15589285714285714,
+          "macro_f1": 0.5707414373013666
+        },
+        {
+          "threshold": 0.59,
+          "detection_rate": 0.9872643485546712,
+          "false_alarm_rate": 0.15232142857142858,
+          "macro_f1": 0.5705987483069932
+        },
+        {
+          "threshold": 0.6,
+          "detection_rate": 0.9859237536656892,
+          "false_alarm_rate": 0.14910714285714285,
+          "macro_f1": 0.5706048911664015
+        },
+        {
+          "threshold": 0.61,
+          "detection_rate": 0.9845831587767072,
+          "false_alarm_rate": 0.1475,
+          "macro_f1": 0.5697554482499756
+        },
+        {
+          "threshold": 0.62,
+          "detection_rate": 0.9822371177209887,
+          "false_alarm_rate": 0.1432142857142857,
+          "macro_f1": 0.5694321714522588
+        },
+        {
+          "threshold": 0.63,
+          "detection_rate": 0.9803937997486385,
+          "false_alarm_rate": 0.13982142857142857,
+          "macro_f1": 0.5686389972345725
+        },
+        {
+          "threshold": 0.64,
+          "detection_rate": 0.9786342689568496,
+          "false_alarm_rate": 0.13607142857142857,
+          "macro_f1": 0.5683807349919869
+        },
+        {
+          "threshold": 0.65,
+          "detection_rate": 0.9768747381650608,
+          "false_alarm_rate": 0.13,
+          "macro_f1": 0.568525592893591
+        },
+        {
+          "threshold": 0.66,
+          "detection_rate": 0.9742773355676582,
+          "false_alarm_rate": 0.12642857142857142,
+          "macro_f1": 0.5669108480105342
+        },
+        {
+          "threshold": 0.67,
+          "detection_rate": 0.9720150816925011,
+          "false_alarm_rate": 0.12196428571428572,
+          "macro_f1": 0.5665372615571969
+        },
+        {
+          "threshold": 0.68,
+          "detection_rate": 0.9696690406367826,
+          "false_alarm_rate": 0.11714285714285715,
+          "macro_f1": 0.5656518147403637
+        },
+        {
+          "threshold": 0.69,
+          "detection_rate": 0.9660661918726435,
+          "false_alarm_rate": 0.11321428571428571,
+          "macro_f1": 0.5647062609589779
+        },
+        {
+          "threshold": 0.7,
+          "detection_rate": 0.963049853372434,
+          "false_alarm_rate": 0.11035714285714286,
+          "macro_f1": 0.5631022849127806
+        },
+        {
+          "threshold": 0.71,
+          "detection_rate": 0.9597821533305404,
+          "false_alarm_rate": 0.10375,
+          "macro_f1": 0.562591081253743
+        },
+        {
+          "threshold": 0.72,
+          "detection_rate": 0.9570171763720151,
+          "false_alarm_rate": 0.09696428571428571,
+          "macro_f1": 0.5613880127459827
+        },
+        {
+          "threshold": 0.73,
+          "detection_rate": 0.9536656891495601,
+          "false_alarm_rate": 0.08839285714285715,
+          "macro_f1": 0.5603762467079249
+        },
+        {
+          "threshold": 0.74,
+          "detection_rate": 0.9496439044826142,
+          "false_alarm_rate": 0.08446428571428571,
+          "macro_f1": 0.5587084444849404
+        },
+        {
+          "threshold": 0.75,
+          "detection_rate": 0.9447004608294931,
+          "false_alarm_rate": 0.07892857142857143,
+          "macro_f1": 0.5568538564052885
+        },
+        {
+          "threshold": 0.76,
+          "detection_rate": 0.9395056556346879,
+          "false_alarm_rate": 0.07410714285714286,
+          "macro_f1": 0.555014018048005
+        },
+        {
+          "threshold": 0.77,
+          "detection_rate": 0.9356514453288647,
+          "false_alarm_rate": 0.06821428571428571,
+          "macro_f1": 0.5540691704702273
+        },
+        {
+          "threshold": 0.78,
+          "detection_rate": 0.9286133221617092,
+          "false_alarm_rate": 0.061785714285714284,
+          "macro_f1": 0.5509487035271021
+        },
+        {
+          "threshold": 0.79,
+          "detection_rate": 0.9226644323418517,
+          "false_alarm_rate": 0.0575,
+          "macro_f1": 0.5469762417161366
+        },
+        {
+          "threshold": 0.8,
+          "detection_rate": 0.9183912861332216,
+          "false_alarm_rate": 0.0525,
+          "macro_f1": 0.5449679548011936
+        },
+        {
+          "threshold": 0.81,
+          "detection_rate": 0.9130289065772936,
+          "false_alarm_rate": 0.048928571428571425,
+          "macro_f1": 0.5414093486990262
+        },
+        {
+          "threshold": 0.82,
+          "detection_rate": 0.9050691244239631,
+          "false_alarm_rate": 0.04428571428571428,
+          "macro_f1": 0.5361088881563078
+        },
+        {
+          "threshold": 0.83,
+          "detection_rate": 0.899204021784667,
+          "false_alarm_rate": 0.040357142857142855,
+          "macro_f1": 0.5316494504371423
+        },
+        {
+          "threshold": 0.84,
+          "detection_rate": 0.8927524088814411,
+          "false_alarm_rate": 0.036071428571428574,
+          "macro_f1": 0.5272862147053022
+        },
+        {
+          "threshold": 0.85,
+          "detection_rate": 0.8861332216170926,
+          "false_alarm_rate": 0.032857142857142856,
+          "macro_f1": 0.5197209773736781
+        },
+        {
+          "threshold": 0.86,
+          "detection_rate": 0.8789275240888144,
+          "false_alarm_rate": 0.029107142857142856,
+          "macro_f1": 0.5136997538222386
+        },
+        {
+          "threshold": 0.87,
+          "detection_rate": 0.8733137829912023,
+          "false_alarm_rate": 0.0275,
+          "macro_f1": 0.5085043471742108
+        },
+        {
+          "threshold": 0.88,
+          "detection_rate": 0.866945957268538,
+          "false_alarm_rate": 0.024642857142857143,
+          "macro_f1": 0.5029856150413474
+        },
+        {
+          "threshold": 0.89,
+          "detection_rate": 0.8630917469627147,
+          "false_alarm_rate": 0.021607142857142856,
+          "macro_f1": 0.49860547391265103
+        },
+        {
+          "threshold": 0.9,
+          "detection_rate": 0.8581483033095937,
+          "false_alarm_rate": 0.01875,
+          "macro_f1": 0.4943038054350753
+        },
+        {
+          "threshold": 0.91,
+          "detection_rate": 0.8540427314620863,
+          "false_alarm_rate": 0.016964285714285713,
+          "macro_f1": 0.49345723674041847
+        },
+        {
+          "threshold": 0.92,
+          "detection_rate": 0.8499371596145789,
+          "false_alarm_rate": 0.015357142857142857,
+          "macro_f1": 0.49058641583433804
+        },
+        {
+          "threshold": 0.93,
+          "detection_rate": 0.8451612903225807,
+          "false_alarm_rate": 0.013035714285714286,
+          "macro_f1": 0.485369915473734
+        },
+        {
+          "threshold": 0.94,
+          "detection_rate": 0.8387934645999162,
+          "false_alarm_rate": 0.010892857142857143,
+          "macro_f1": 0.4815507577488315
+        },
+        {
+          "threshold": 0.95,
+          "detection_rate": 0.8330121491411814,
+          "false_alarm_rate": 0.009285714285714286,
+          "macro_f1": 0.47846750857131914
+        },
+        {
+          "threshold": 0.96,
+          "detection_rate": 0.8253875157100964,
+          "false_alarm_rate": 0.008035714285714285,
+          "macro_f1": 0.4750116936862624
+        },
+        {
+          "threshold": 0.97,
+          "detection_rate": 0.8165060745705907,
+          "false_alarm_rate": 0.0069642857142857145,
+          "macro_f1": 0.47119803022513934
+        },
+        {
+          "threshold": 0.98,
+          "detection_rate": 0.8027649769585253,
+          "false_alarm_rate": 0.005,
+          "macro_f1": 0.46601751048389684
+        },
+        {
+          "threshold": 0.99,
+          "detection_rate": 0.7813992459153749,
+          "false_alarm_rate": 0.004285714285714286,
+          "macro_f1": 0.4473166293713883
+        }
+      ],
+      "test_curve": [
+        {
+          "threshold": 0.05,
+          "detection_rate": 0.9999558810553252,
+          "false_alarm_rate": 0.42308108108108106,
+          "macro_f1": 0.4543424345232559
+        },
+        {
+          "threshold": 0.06,
+          "detection_rate": 0.9999558810553252,
+          "false_alarm_rate": 0.4228918918918919,
+          "macro_f1": 0.45437663632667347
+        },
+        {
+          "threshold": 0.07,
+          "detection_rate": 0.9998897026383129,
+          "false_alarm_rate": 0.42286486486486485,
+          "macro_f1": 0.4543478220474717
+        },
+        {
+          "threshold": 0.08,
+          "detection_rate": 0.9998676431659754,
+          "false_alarm_rate": 0.4227837837837838,
+          "macro_f1": 0.454364162782573
+        },
+        {
+          "threshold": 0.09,
+          "detection_rate": 0.9998455836936381,
+          "false_alarm_rate": 0.42267567567567566,
+          "macro_f1": 0.4543918651310686
+        },
+        {
+          "threshold": 0.1,
+          "detection_rate": 0.9998455836936381,
+          "false_alarm_rate": 0.42245945945945945,
+          "macro_f1": 0.4544489150967749
+        },
+        {
+          "threshold": 0.11,
+          "detection_rate": 0.9998455836936381,
+          "false_alarm_rate": 0.42243243243243245,
+          "macro_f1": 0.4544542468226946
+        },
+        {
+          "threshold": 0.12,
+          "detection_rate": 0.9998455836936381,
+          "false_alarm_rate": 0.4224054054054054,
+          "macro_f1": 0.4544595787729948
+        },
+        {
+          "threshold": 0.13,
+          "detection_rate": 0.9998235242213006,
+          "false_alarm_rate": 0.4223243243243243,
+          "macro_f1": 0.45447592659605424
+        },
+        {
+          "threshold": 0.14,
+          "detection_rate": 0.9997794052766258,
+          "false_alarm_rate": 0.42227027027027025,
+          "macro_f1": 0.454487294211608
+        },
+        {
+          "threshold": 0.15,
+          "detection_rate": 0.9997794052766258,
+          "false_alarm_rate": 0.42224324324324325,
+          "macro_f1": 0.45449799810224273
+        },
+        {
+          "threshold": 0.16,
+          "detection_rate": 0.9997794052766258,
+          "false_alarm_rate": 0.42224324324324325,
+          "macro_f1": 0.45449799810224273
+        },
+        {
+          "threshold": 0.17,
+          "detection_rate": 0.9997573458042883,
+          "false_alarm_rate": 0.4221891891891892,
+          "macro_f1": 0.45450052175205186
+        },
+        {
+          "threshold": 0.18,
+          "detection_rate": 0.999735286331951,
+          "false_alarm_rate": 0.4221891891891892,
+          "macro_f1": 0.45449237828284117
+        },
+        {
+          "threshold": 0.19,
+          "detection_rate": 0.9997132268596135,
+          "false_alarm_rate": 0.4221351351351351,
+          "macro_f1": 0.4545033963862557
+        },
+        {
+          "threshold": 0.2,
+          "detection_rate": 0.9996691079149387,
+          "false_alarm_rate": 0.4221351351351351,
+          "macro_f1": 0.4545144153630477
+        },
+        {
+          "threshold": 0.21,
+          "detection_rate": 0.9996470484426012,
+          "false_alarm_rate": 0.42208108108108106,
+          "macro_f1": 0.45452581510229073
+        },
+        {
+          "threshold": 0.22,
+          "detection_rate": 0.999580870025589,
+          "false_alarm_rate": 0.42202702702702705,
+          "macro_f1": 0.45453753794304125
+        },
+        {
+          "threshold": 0.23,
+          "detection_rate": 0.999580870025589,
+          "false_alarm_rate": 0.421972972972973,
+          "macro_f1": 0.45454508995384124
+        },
+        {
+          "threshold": 0.24,
+          "detection_rate": 0.9995367510809141,
+          "false_alarm_rate": 0.42186486486486485,
+          "macro_f1": 0.45457433528219315
+        },
+        {
+          "threshold": 0.25,
+          "detection_rate": 0.9994485131915645,
+          "false_alarm_rate": 0.42183783783783785,
+          "macro_f1": 0.4545857587557263
+        },
+        {
+          "threshold": 0.26,
+          "detection_rate": 0.9994485131915645,
+          "false_alarm_rate": 0.42162162162162165,
+          "macro_f1": 0.4546159688374149
+        },
+        {
+          "threshold": 0.27,
+          "detection_rate": 0.9994485131915645,
+          "false_alarm_rate": 0.4212972972972973,
+          "macro_f1": 0.45466129144687606
+        },
+        {
+          "threshold": 0.28,
+          "detection_rate": 0.9994485131915645,
+          "false_alarm_rate": 0.4211081081081081,
+          "macro_f1": 0.4546877337974527
+        },
+        {
+          "threshold": 0.29,
+          "detection_rate": 0.9994043942468896,
+          "false_alarm_rate": 0.420972972972973,
+          "macro_f1": 0.4547104478421601
+        },
+        {
+          "threshold": 0.3,
+          "detection_rate": 0.9993823347745522,
+          "false_alarm_rate": 0.4209189189189189,
+          "macro_f1": 0.45472711927689363
+        },
+        {
+          "threshold": 0.31,
+          "detection_rate": 0.9993382158298774,
+          "false_alarm_rate": 0.4204864864864865,
+          "macro_f1": 0.4547929572318223
+        },
+        {
+          "threshold": 0.32,
+          "detection_rate": 0.9993161563575399,
+          "false_alarm_rate": 0.4201621621621622,
+          "macro_f1": 0.45483769551940656
+        },
+        {
+          "threshold": 0.33,
+          "detection_rate": 0.9992720374128651,
+          "false_alarm_rate": 0.4197027027027027,
+          "macro_f1": 0.454886237897035
+        },
+        {
+          "threshold": 0.34,
+          "detection_rate": 0.9992279184681903,
+          "false_alarm_rate": 0.4193783783783784,
+          "macro_f1": 0.45491527110988816
+        },
+        {
+          "threshold": 0.35,
+          "detection_rate": 0.9992279184681903,
+          "false_alarm_rate": 0.4189459459459459,
+          "macro_f1": 0.45497576972747333
+        },
+        {
+          "threshold": 0.36,
+          "detection_rate": 0.9992058589958528,
+          "false_alarm_rate": 0.4187837837837838,
+          "macro_f1": 0.4550003735407758
+        },
+        {
+          "threshold": 0.37,
+          "detection_rate": 0.9991396805788405,
+          "false_alarm_rate": 0.4185945945945946,
+          "macro_f1": 0.45501086380490124
+        },
+        {
+          "threshold": 0.38,
+          "detection_rate": 0.9989852642724786,
+          "false_alarm_rate": 0.41786486486486485,
+          "macro_f1": 0.4550759081735604
+        },
+        {
+          "threshold": 0.39,
+          "detection_rate": 0.9986323127150799,
+          "false_alarm_rate": 0.41702702702702704,
+          "macro_f1": 0.4550639566959623
+        },
+        {
+          "threshold": 0.4,
+          "detection_rate": 0.998433777464043,
+          "false_alarm_rate": 0.416945945945946,
+          "macro_f1": 0.4550045439663216
+        },
+        {
+          "threshold": 0.41,
+          "detection_rate": 0.9983675990470308,
+          "false_alarm_rate": 0.4167027027027027,
+          "macro_f1": 0.4550139212243674
+        },
+        {
+          "threshold": 0.42,
+          "detection_rate": 0.9981911232683314,
+          "false_alarm_rate": 0.414972972972973,
+          "macro_f1": 0.45520017721408185
+        },
+        {
+          "threshold": 0.43,
+          "detection_rate": 0.9980146474896321,
+          "false_alarm_rate": 0.4137837837837838,
+          "macro_f1": 0.4553108062938306
+        },
+        {
+          "threshold": 0.44,
+          "detection_rate": 0.9977719932939204,
+          "false_alarm_rate": 0.41235135135135137,
+          "macro_f1": 0.4554408282451138
+        },
+        {
+          "threshold": 0.45,
+          "detection_rate": 0.9976396364598958,
+          "false_alarm_rate": 0.4114864864864865,
+          "macro_f1": 0.45552248278710683
+        },
+        {
+          "threshold": 0.46,
+          "detection_rate": 0.9974631606811966,
+          "false_alarm_rate": 0.4092702702702703,
+          "macro_f1": 0.4557839156057996
+        },
+        {
+          "threshold": 0.47,
+          "detection_rate": 0.997330803847172,
+          "false_alarm_rate": 0.4081351351351351,
+          "macro_f1": 0.4559019542731284
+        },
+        {
+          "threshold": 0.48,
+          "detection_rate": 0.9970881496514603,
+          "false_alarm_rate": 0.40618918918918917,
+          "macro_f1": 0.4560936517743273
+        },
+        {
+          "threshold": 0.49,
+          "detection_rate": 0.9968896144004236,
+          "false_alarm_rate": 0.40459459459459457,
+          "macro_f1": 0.4562541765240768
+        },
+        {
+          "threshold": 0.5,
+          "detection_rate": 0.9963822465366629,
+          "false_alarm_rate": 0.40278378378378377,
+          "macro_f1": 0.4563262507173416
+        },
+        {
+          "threshold": 0.51,
+          "detection_rate": 0.9956763434218654,
+          "false_alarm_rate": 0.4012162162162162,
+          "macro_f1": 0.4562877597527333
+        },
+        {
+          "threshold": 0.52,
+          "detection_rate": 0.9953454513368041,
+          "false_alarm_rate": 0.3982702702702703,
+          "macro_f1": 0.4565834293321104
+        },
+        {
+          "threshold": 0.53,
+          "detection_rate": 0.9943748345539575,
+          "false_alarm_rate": 0.3948108108108108,
+          "macro_f1": 0.45670498770876494
+        },
+        {
+          "threshold": 0.54,
+          "detection_rate": 0.9934042177711109,
+          "false_alarm_rate": 0.39194594594594595,
+          "macro_f1": 0.4567509073329207
+        },
+        {
+          "threshold": 0.55,
+          "detection_rate": 0.9921468278478779,
+          "false_alarm_rate": 0.3882972972972973,
+          "macro_f1": 0.45677243387759
+        },
+        {
+          "threshold": 0.56,
+          "detection_rate": 0.9909335568693197,
+          "false_alarm_rate": 0.3834324324324324,
+          "macro_f1": 0.4569953189890473
+        },
+        {
+          "threshold": 0.57,
+          "detection_rate": 0.9900511779758229,
+          "false_alarm_rate": 0.3786216216216216,
+          "macro_f1": 0.45733877839274106
+        },
+        {
+          "threshold": 0.58,
+          "detection_rate": 0.989279096444013,
+          "false_alarm_rate": 0.37416216216216214,
+          "macro_f1": 0.45766736180921497
+        },
+        {
+          "threshold": 0.59,
+          "detection_rate": 0.9882864201888291,
+          "false_alarm_rate": 0.36845945945945946,
+          "macro_f1": 0.4581055568627347
+        },
+        {
+          "threshold": 0.6,
+          "detection_rate": 0.9869849113209213,
+          "false_alarm_rate": 0.3627027027027027,
+          "macro_f1": 0.4583925966189507
+        },
+        {
+          "threshold": 0.61,
+          "detection_rate": 0.9855951645636636,
+          "false_alarm_rate": 0.35702702702702704,
+          "macro_f1": 0.4586407628146493
+        },
+        {
+          "threshold": 0.62,
+          "detection_rate": 0.984205417806406,
+          "false_alarm_rate": 0.35086486486486484,
+          "macro_f1": 0.4590518634304134
+        },
+        {
+          "threshold": 0.63,
+          "detection_rate": 0.9831686226065472,
+          "false_alarm_rate": 0.34464864864864864,
+          "macro_f1": 0.4595266179295325
+        },
+        {
+          "threshold": 0.64,
+          "detection_rate": 0.9818229947939645,
+          "false_alarm_rate": 0.3381081081081081,
+          "macro_f1": 0.45997876145063704
+        },
+        {
+          "threshold": 0.65,
+          "detection_rate": 0.9796832259772347,
+          "false_alarm_rate": 0.33056756756756756,
+          "macro_f1": 0.4602256025441463
+        },
+        {
+          "threshold": 0.66,
+          "detection_rate": 0.9778522897732286,
+          "false_alarm_rate": 0.3221081081081081,
+          "macro_f1": 0.4606888346522219
+        },
+        {
+          "threshold": 0.67,
+          "detection_rate": 0.9756684020118239,
+          "false_alarm_rate": 0.31183783783783786,
+          "macro_f1": 0.4612672279001265
+        },
+        {
+          "threshold": 0.68,
+          "detection_rate": 0.9733080384717198,
+          "false_alarm_rate": 0.3023783783783784,
+          "macro_f1": 0.46166418268633447
+        },
+        {
+          "threshold": 0.69,
+          "detection_rate": 0.9705726639018795,
+          "false_alarm_rate": 0.2931351351351351,
+          "macro_f1": 0.46183329904465964
+        },
+        {
+          "threshold": 0.7,
+          "detection_rate": 0.9677269919703521,
+          "false_alarm_rate": 0.28278378378378377,
+          "macro_f1": 0.4621296289985031
+        },
+        {
+          "threshold": 0.71,
+          "detection_rate": 0.9646827847877879,
+          "false_alarm_rate": 0.271,
+          "macro_f1": 0.4625148499416977
+        },
+        {
+          "threshold": 0.72,
+          "detection_rate": 0.9619253507456101,
+          "false_alarm_rate": 0.2608918918918919,
+          "macro_f1": 0.4627483886132852
+        },
+        {
+          "threshold": 0.73,
+          "detection_rate": 0.9584178946439601,
+          "false_alarm_rate": 0.25108108108108107,
+          "macro_f1": 0.4624837476698711
+        },
+        {
+          "threshold": 0.74,
+          "detection_rate": 0.9549766169593223,
+          "false_alarm_rate": 0.2397837837837838,
+          "macro_f1": 0.4624631483556095
+        },
+        {
+          "threshold": 0.75,
+          "detection_rate": 0.9517779934703962,
+          "false_alarm_rate": 0.22772972972972974,
+          "macro_f1": 0.46265391423490837
+        },
+        {
+          "threshold": 0.76,
+          "detection_rate": 0.9479617047560223,
+          "false_alarm_rate": 0.2151081081081081,
+          "macro_f1": 0.462626366094465
+        },
+        {
+          "threshold": 0.77,
+          "detection_rate": 0.943395393982176,
+          "false_alarm_rate": 0.20337837837837838,
+          "macro_f1": 0.46204979177941424
+        },
+        {
+          "threshold": 0.78,
+          "detection_rate": 0.9391158563487162,
+          "false_alarm_rate": 0.19027027027027027,
+          "macro_f1": 0.461607282523829
+        },
+        {
+          "threshold": 0.79,
+          "detection_rate": 0.9347260213535692,
+          "false_alarm_rate": 0.17772972972972972,
+          "macro_f1": 0.4609538347415
+        },
+        {
+          "threshold": 0.8,
+          "detection_rate": 0.9298288184946616,
+          "false_alarm_rate": 0.16616216216216217,
+          "macro_f1": 0.4598565036023839
+        },
+        {
+          "threshold": 0.81,
+          "detection_rate": 0.9252404482484778,
+          "false_alarm_rate": 0.1547837837837838,
+          "macro_f1": 0.45870620934471945
+        },
+        {
+          "threshold": 0.82,
+          "detection_rate": 0.9201447101385335,
+          "false_alarm_rate": 0.14302702702702702,
+          "macro_f1": 0.45718176029768864
+        },
+        {
+          "threshold": 0.83,
+          "detection_rate": 0.9142327715521045,
+          "false_alarm_rate": 0.13194594594594594,
+          "macro_f1": 0.45478363786462117
+        },
+        {
+          "threshold": 0.84,
+          "detection_rate": 0.9085414276890497,
+          "false_alarm_rate": 0.12351351351351351,
+          "macro_f1": 0.45237283758136604
+        },
+        {
+          "threshold": 0.85,
+          "detection_rate": 0.9026515485749581,
+          "false_alarm_rate": 0.1124054054054054,
+          "macro_f1": 0.44978740798834493
+        },
+        {
+          "threshold": 0.86,
+          "detection_rate": 0.897732286243713,
+          "false_alarm_rate": 0.10064864864864864,
+          "macro_f1": 0.44804422798368576
+        },
+        {
+          "threshold": 0.87,
+          "detection_rate": 0.89296744021883,
+          "false_alarm_rate": 0.08951351351351351,
+          "macro_f1": 0.44641182450278183
+        },
+        {
+          "threshold": 0.88,
+          "detection_rate": 0.8882687726109592,
+          "false_alarm_rate": 0.0772972972972973,
+          "macro_f1": 0.44465067466385405
+        },
+        {
+          "threshold": 0.89,
+          "detection_rate": 0.8835701050030883,
+          "false_alarm_rate": 0.06843243243243244,
+          "macro_f1": 0.4429190198318473
+        },
+        {
+          "threshold": 0.9,
+          "detection_rate": 0.8792905673696285,
+          "false_alarm_rate": 0.059,
+          "macro_f1": 0.4429264527049031
+        },
+        {
+          "threshold": 0.91,
+          "detection_rate": 0.87534192182123,
+          "false_alarm_rate": 0.05148648648648649,
+          "macro_f1": 0.4423666039592248
+        },
+        {
+          "threshold": 0.92,
+          "detection_rate": 0.8709520868260832,
+          "false_alarm_rate": 0.04413513513513514,
+          "macro_f1": 0.44245939096752573
+        },
+        {
+          "threshold": 0.93,
+          "detection_rate": 0.8658784081884762,
+          "false_alarm_rate": 0.035702702702702704,
+          "macro_f1": 0.4428084655211017
+        },
+        {
+          "threshold": 0.94,
+          "detection_rate": 0.8597899938233478,
+          "false_alarm_rate": 0.027891891891891892,
+          "macro_f1": 0.4429986670521259
+        },
+        {
+          "threshold": 0.95,
+          "detection_rate": 0.8537015794582193,
+          "false_alarm_rate": 0.02218918918918919,
+          "macro_f1": 0.44443584437609196
+        },
+        {
+          "threshold": 0.96,
+          "detection_rate": 0.8457160504720727,
+          "false_alarm_rate": 0.016324324324324326,
+          "macro_f1": 0.44508860040568327
+        },
+        {
+          "threshold": 0.97,
+          "detection_rate": 0.8368040236477543,
+          "false_alarm_rate": 0.011513513513513514,
+          "macro_f1": 0.445508497631064
+        },
+        {
+          "threshold": 0.98,
+          "detection_rate": 0.8225977234624547,
+          "false_alarm_rate": 0.0071081081081081085,
+          "macro_f1": 0.4434081391270281
+        },
+        {
+          "threshold": 0.99,
+          "detection_rate": 0.7963910703255979,
+          "false_alarm_rate": 0.003972972972972973,
+          "macro_f1": 0.4298179796088649
+        }
+      ],
+      "test_default": {
+        "macro_f1": 0.4565301870703662,
+        "detection_rate": 0.9955881055325156,
+        "false_alarm_rate": 0.4002702702702703,
+        "accuracy": 0.6977845795073604
+      },
+      "test_at_chosen": {
+        "macro_f1": 0.4624837476698711,
+        "detection_rate": 0.9584178946439601,
+        "false_alarm_rate": 0.25108108108108107,
+        "accuracy": 0.7460525676529175
+      }
+    },
+    "rf": {
+      "chosen_threshold": 0.75,
+      "val_curve": [
+        {
+          "threshold": 0.05,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20642857142857143,
+          "macro_f1": 0.6384243805652786
+        },
+        {
+          "threshold": 0.06,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20589285714285716,
+          "macro_f1": 0.6385022060366828
+        },
+        {
+          "threshold": 0.07,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20535714285714285,
+          "macro_f1": 0.638600202468851
+        },
+        {
+          "threshold": 0.08,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20517857142857143,
+          "macro_f1": 0.6386233260243058
+        },
+        {
+          "threshold": 0.09,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.2042857142857143,
+          "macro_f1": 0.638739223039718
+        },
+        {
+          "threshold": 0.1,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20375,
+          "macro_f1": 0.6388114963586559
+        },
+        {
+          "threshold": 0.11,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.2032142857142857,
+          "macro_f1": 0.6388842013446144
+        },
+        {
+          "threshold": 0.12,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20214285714285715,
+          "macro_f1": 0.639031651960354
+        },
+        {
+          "threshold": 0.13,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.20160714285714285,
+          "macro_f1": 0.6391660257110645
+        },
+        {
+          "threshold": 0.14,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.2007142857142857,
+          "macro_f1": 0.6392929768577462
+        },
+        {
+          "threshold": 0.15,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.2,
+          "macro_f1": 0.6393874304804497
+        },
+        {
+          "threshold": 0.16,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.1994642857142857,
+          "macro_f1": 0.639463936812083
+        },
+        {
+          "threshold": 0.17,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.19892857142857143,
+          "macro_f1": 0.6395460539330895
+        },
+        {
+          "threshold": 0.18,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.19785714285714287,
+          "macro_f1": 0.6397047853924902
+        },
+        {
+          "threshold": 0.19,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.19660714285714287,
+          "macro_f1": 0.6398481364874156
+        },
+        {
+          "threshold": 0.2,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.19589285714285715,
+          "macro_f1": 0.6399521797657368
+        },
+        {
+          "threshold": 0.21,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.195,
+          "macro_f1": 0.6400837102175918
+        },
+        {
+          "threshold": 0.22,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.19410714285714287,
+          "macro_f1": 0.6402210488776514
+        },
+        {
+          "threshold": 0.23,
+          "detection_rate": 0.9999162128194387,
+          "false_alarm_rate": 0.19285714285714287,
+          "macro_f1": 0.6404077520088314
+        },
+        {
+          "threshold": 0.24,
+          "detection_rate": 0.9998324256388772,
+          "false_alarm_rate": 0.19214285714285714,
+          "macro_f1": 0.6404805136362971
+        },
+        {
+          "threshold": 0.25,
+          "detection_rate": 0.9998324256388772,
+          "false_alarm_rate": 0.19160714285714286,
+          "macro_f1": 0.6405631241820702
+        },
+        {
+          "threshold": 0.26,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.19071428571428573,
+          "macro_f1": 0.6407277562670235
+        },
+        {
+          "threshold": 0.27,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.18910714285714286,
+          "macro_f1": 0.6410386594154681
+        },
+        {
+          "threshold": 0.28,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.18785714285714286,
+          "macro_f1": 0.6413203241037844
+        },
+        {
+          "threshold": 0.29,
+          "detection_rate": 0.9996648512777545,
+          "false_alarm_rate": 0.18660714285714286,
+          "macro_f1": 0.6415138325153356
+        },
+        {
+          "threshold": 0.3,
+          "detection_rate": 0.9995810640971932,
+          "false_alarm_rate": 0.18517857142857144,
+          "macro_f1": 0.6416918041624551
+        },
+        {
+          "threshold": 0.31,
+          "detection_rate": 0.999329702555509,
+          "false_alarm_rate": 0.18357142857142858,
+          "macro_f1": 0.6414081796175576
+        },
+        {
+          "threshold": 0.32,
+          "detection_rate": 0.9992459153749477,
+          "false_alarm_rate": 0.18089285714285713,
+          "macro_f1": 0.6418123035639819
+        },
+        {
+          "threshold": 0.33,
+          "detection_rate": 0.9990783410138249,
+          "false_alarm_rate": 0.17857142857142858,
+          "macro_f1": 0.6422321991244714
+        },
+        {
+          "threshold": 0.34,
+          "detection_rate": 0.9988269794721407,
+          "false_alarm_rate": 0.17625,
+          "macro_f1": 0.6426731927758449
+        },
+        {
+          "threshold": 0.35,
+          "detection_rate": 0.9983242563887725,
+          "false_alarm_rate": 0.17357142857142857,
+          "macro_f1": 0.642859588185035
+        },
+        {
+          "threshold": 0.36,
+          "detection_rate": 0.9981566820276497,
+          "false_alarm_rate": 0.17089285714285715,
+          "macro_f1": 0.6432686617293935
+        },
+        {
+          "threshold": 0.37,
+          "detection_rate": 0.9979053204859657,
+          "false_alarm_rate": 0.16964285714285715,
+          "macro_f1": 0.6429205571925728
+        },
+        {
+          "threshold": 0.38,
+          "detection_rate": 0.9976539589442815,
+          "false_alarm_rate": 0.16625,
+          "macro_f1": 0.6433344303126265
+        },
+        {
+          "threshold": 0.39,
+          "detection_rate": 0.9973188102220361,
+          "false_alarm_rate": 0.16303571428571428,
+          "macro_f1": 0.6438186055841046
+        },
+        {
+          "threshold": 0.4,
+          "detection_rate": 0.9970674486803519,
+          "false_alarm_rate": 0.16071428571428573,
+          "macro_f1": 0.6441369011730296
+        },
+        {
+          "threshold": 0.41,
+          "detection_rate": 0.9964809384164223,
+          "false_alarm_rate": 0.15875,
+          "macro_f1": 0.6442466724449749
+        },
+        {
+          "threshold": 0.42,
+          "detection_rate": 0.9963133640552996,
+          "false_alarm_rate": 0.15464285714285714,
+          "macro_f1": 0.6444486538107076
+        },
+        {
+          "threshold": 0.43,
+          "detection_rate": 0.9961457896941768,
+          "false_alarm_rate": 0.15232142857142858,
+          "macro_f1": 0.6447528400803544
+        },
+        {
+          "threshold": 0.44,
+          "detection_rate": 0.9956430666108086,
+          "false_alarm_rate": 0.1492857142857143,
+          "macro_f1": 0.645001438010231
+        },
+        {
+          "threshold": 0.45,
+          "detection_rate": 0.9952241307080016,
+          "false_alarm_rate": 0.1457142857142857,
+          "macro_f1": 0.644928849145011
+        },
+        {
+          "threshold": 0.46,
+          "detection_rate": 0.9940511101801425,
+          "false_alarm_rate": 0.14267857142857143,
+          "macro_f1": 0.6449739755553365
+        },
+        {
+          "threshold": 0.47,
+          "detection_rate": 0.9935483870967742,
+          "false_alarm_rate": 0.13982142857142857,
+          "macro_f1": 0.6452438409176428
+        },
+        {
+          "threshold": 0.48,
+          "detection_rate": 0.9931294511939673,
+          "false_alarm_rate": 0.13625,
+          "macro_f1": 0.6456862679637836
+        },
+        {
+          "threshold": 0.49,
+          "detection_rate": 0.992375366568915,
+          "false_alarm_rate": 0.13375,
+          "macro_f1": 0.6458060735690714
+        },
+        {
+          "threshold": 0.5,
+          "detection_rate": 0.9919564306661081,
+          "false_alarm_rate": 0.12946428571428573,
+          "macro_f1": 0.6464979574432108
+        },
+        {
+          "threshold": 0.51,
+          "detection_rate": 0.9916212819438626,
+          "false_alarm_rate": 0.12517857142857142,
+          "macro_f1": 0.647237173252008
+        },
+        {
+          "threshold": 0.52,
+          "detection_rate": 0.9909509844993716,
+          "false_alarm_rate": 0.12303571428571429,
+          "macro_f1": 0.6475490679854731
+        },
+        {
+          "threshold": 0.53,
+          "detection_rate": 0.9901968998743192,
+          "false_alarm_rate": 0.11892857142857143,
+          "macro_f1": 0.6481421264954081
+        },
+        {
+          "threshold": 0.54,
+          "detection_rate": 0.9891914537075828,
+          "false_alarm_rate": 0.11535714285714285,
+          "macro_f1": 0.6480647531279937
+        },
+        {
+          "threshold": 0.55,
+          "detection_rate": 0.9882697947214076,
+          "false_alarm_rate": 0.10892857142857143,
+          "macro_f1": 0.6482227169721008
+        },
+        {
+          "threshold": 0.56,
+          "detection_rate": 0.9868454126518643,
+          "false_alarm_rate": 0.10589285714285715,
+          "macro_f1": 0.6476363662182971
+        },
+        {
+          "threshold": 0.57,
+          "detection_rate": 0.9857561793045664,
+          "false_alarm_rate": 0.10303571428571429,
+          "macro_f1": 0.6471494173131075
+        },
+        {
+          "threshold": 0.58,
+          "detection_rate": 0.9844155844155844,
+          "false_alarm_rate": 0.09982142857142857,
+          "macro_f1": 0.6474081382074559
+        },
+        {
+          "threshold": 0.59,
+          "detection_rate": 0.9832425638877251,
+          "false_alarm_rate": 0.09678571428571428,
+          "macro_f1": 0.6476831100005674
+        },
+        {
+          "threshold": 0.6,
+          "detection_rate": 0.9817343946376205,
+          "false_alarm_rate": 0.09285714285714286,
+          "macro_f1": 0.647949590039969
+        },
+        {
+          "threshold": 0.61,
+          "detection_rate": 0.9804775869291998,
+          "false_alarm_rate": 0.08839285714285715,
+          "macro_f1": 0.6470462209217405
+        },
+        {
+          "threshold": 0.62,
+          "detection_rate": 0.9793045664013406,
+          "false_alarm_rate": 0.08464285714285714,
+          "macro_f1": 0.6459751137293412
+        },
+        {
+          "threshold": 0.63,
+          "detection_rate": 0.9777126099706744,
+          "false_alarm_rate": 0.08107142857142857,
+          "macro_f1": 0.6453175931147836
+        },
+        {
+          "threshold": 0.64,
+          "detection_rate": 0.9761206535400084,
+          "false_alarm_rate": 0.07714285714285714,
+          "macro_f1": 0.6447748055139706
+        },
+        {
+          "threshold": 0.65,
+          "detection_rate": 0.9743611227482195,
+          "false_alarm_rate": 0.07392857142857143,
+          "macro_f1": 0.6444794781620202
+        },
+        {
+          "threshold": 0.66,
+          "detection_rate": 0.9720988688730624,
+          "false_alarm_rate": 0.07017857142857142,
+          "macro_f1": 0.6430190436043659
+        },
+        {
+          "threshold": 0.67,
+          "detection_rate": 0.9699204021784666,
+          "false_alarm_rate": 0.06660714285714285,
+          "macro_f1": 0.642736264431355
+        },
+        {
+          "threshold": 0.68,
+          "detection_rate": 0.9679095098449937,
+          "false_alarm_rate": 0.06357142857142857,
+          "macro_f1": 0.6424578404440802
+        },
+        {
+          "threshold": 0.69,
+          "detection_rate": 0.9662337662337662,
+          "false_alarm_rate": 0.060714285714285714,
+          "macro_f1": 0.6421325904301326
+        },
+        {
+          "threshold": 0.7,
+          "detection_rate": 0.9634687892752409,
+          "false_alarm_rate": 0.057678571428571426,
+          "macro_f1": 0.6415687711781042
+        },
+        {
+          "threshold": 0.71,
+          "detection_rate": 0.9613741097612065,
+          "false_alarm_rate": 0.05482142857142857,
+          "macro_f1": 0.6403905035153454
+        },
+        {
+          "threshold": 0.72,
+          "detection_rate": 0.9584415584415584,
+          "false_alarm_rate": 0.053214285714285714,
+          "macro_f1": 0.6392367829432931
+        },
+        {
+          "threshold": 0.73,
+          "detection_rate": 0.9558441558441558,
+          "false_alarm_rate": 0.04946428571428572,
+          "macro_f1": 0.6386226225883376
+        },
+        {
+          "threshold": 0.74,
+          "detection_rate": 0.9535819019689987,
+          "false_alarm_rate": 0.045535714285714284,
+          "macro_f1": 0.6378955489474442
+        },
+        {
+          "threshold": 0.75,
+          "detection_rate": 0.9503979891076665,
+          "false_alarm_rate": 0.04232142857142857,
+          "macro_f1": 0.6368439918720477
+        },
+        {
+          "threshold": 0.76,
+          "detection_rate": 0.9478843736908253,
+          "false_alarm_rate": 0.04107142857142857,
+          "macro_f1": 0.6356069703227123
+        },
+        {
+          "threshold": 0.77,
+          "detection_rate": 0.9449518223711773,
+          "false_alarm_rate": 0.03964285714285714,
+          "macro_f1": 0.6344699379884637
+        },
+        {
+          "threshold": 0.78,
+          "detection_rate": 0.9426895684960201,
+          "false_alarm_rate": 0.037142857142857144,
+          "macro_f1": 0.6331035758179737
+        },
+        {
+          "threshold": 0.79,
+          "detection_rate": 0.9395894428152493,
+          "false_alarm_rate": 0.03482142857142857,
+          "macro_f1": 0.6316736659414741
+        },
+        {
+          "threshold": 0.8,
+          "detection_rate": 0.936154168412233,
+          "false_alarm_rate": 0.03232142857142857,
+          "macro_f1": 0.6301279691252922
+        },
+        {
+          "threshold": 0.81,
+          "detection_rate": 0.9320485965647256,
+          "false_alarm_rate": 0.030714285714285715,
+          "macro_f1": 0.628082070451051
+        },
+        {
+          "threshold": 0.82,
+          "detection_rate": 0.9273565144532886,
+          "false_alarm_rate": 0.029107142857142856,
+          "macro_f1": 0.6244234492549431
+        },
+        {
+          "threshold": 0.83,
+          "detection_rate": 0.923837452869711,
+          "false_alarm_rate": 0.025892857142857145,
+          "macro_f1": 0.6229259587228644
+        },
+        {
+          "threshold": 0.84,
+          "detection_rate": 0.9201508169250104,
+          "false_alarm_rate": 0.024107142857142858,
+          "macro_f1": 0.6211054449251955
+        },
+        {
+          "threshold": 0.85,
+          "detection_rate": 0.9157100963552577,
+          "false_alarm_rate": 0.021607142857142856,
+          "macro_f1": 0.6179761406009545
+        },
+        {
+          "threshold": 0.86,
+          "detection_rate": 0.9114369501466275,
+          "false_alarm_rate": 0.019464285714285715,
+          "macro_f1": 0.6154861210678052
+        },
+        {
+          "threshold": 0.87,
+          "detection_rate": 0.9056556346878928,
+          "false_alarm_rate": 0.017142857142857144,
+          "macro_f1": 0.6110688264006628
+        },
+        {
+          "threshold": 0.88,
+          "detection_rate": 0.9012149141181399,
+          "false_alarm_rate": 0.015535714285714286,
+          "macro_f1": 0.6069548262331976
+        },
+        {
+          "threshold": 0.89,
+          "detection_rate": 0.8960201089233347,
+          "false_alarm_rate": 0.013392857142857142,
+          "macro_f1": 0.6039607881163104
+        },
+        {
+          "threshold": 0.9,
+          "detection_rate": 0.8900712191034772,
+          "false_alarm_rate": 0.011428571428571429,
+          "macro_f1": 0.5966329029083155
+        },
+        {
+          "threshold": 0.91,
+          "detection_rate": 0.8834520318391286,
+          "false_alarm_rate": 0.01017857142857143,
+          "macro_f1": 0.5890456506289177
+        },
+        {
+          "threshold": 0.92,
+          "detection_rate": 0.8759111855886049,
+          "false_alarm_rate": 0.008392857142857143,
+          "macro_f1": 0.5806484173992008
+        },
+        {
+          "threshold": 0.93,
+          "detection_rate": 0.8667783829074152,
+          "false_alarm_rate": 0.0066071428571428574,
+          "macro_f1": 0.575393877026851
+        },
+        {
+          "threshold": 0.94,
+          "detection_rate": 0.8585672392124005,
+          "false_alarm_rate": 0.005178571428571428,
+          "macro_f1": 0.5705385264904066
+        },
+        {
+          "threshold": 0.95,
+          "detection_rate": 0.8496857980728948,
+          "false_alarm_rate": 0.004107142857142857,
+          "macro_f1": 0.5647198686712425
+        },
+        {
+          "threshold": 0.96,
+          "detection_rate": 0.8397989107666527,
+          "false_alarm_rate": 0.00375,
+          "macro_f1": 0.5549598092537593
+        },
+        {
+          "threshold": 0.97,
+          "detection_rate": 0.8263091746962715,
+          "false_alarm_rate": 0.0023214285714285715,
+          "macro_f1": 0.5440945744528887
+        },
+        {
+          "threshold": 0.98,
+          "detection_rate": 0.807624633431085,
+          "false_alarm_rate": 0.002142857142857143,
+          "macro_f1": 0.5264807703206927
+        },
+        {
+          "threshold": 0.99,
+          "detection_rate": 0.7678257226644324,
+          "false_alarm_rate": 0.0019642857142857144,
+          "macro_f1": 0.4841152476558154
+        }
+      ],
+      "test_curve": [
+        {
+          "threshold": 0.05,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.4496756756756757,
+          "macro_f1": 0.4863498556046024
+        },
+        {
+          "threshold": 0.06,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.4462162162162162,
+          "macro_f1": 0.4883254935657192
+        },
+        {
+          "threshold": 0.07,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.4442972972972973,
+          "macro_f1": 0.48869483796488256
+        },
+        {
+          "threshold": 0.08,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.4422972972972973,
+          "macro_f1": 0.48904220448941027
+        },
+        {
+          "threshold": 0.09,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.43854054054054054,
+          "macro_f1": 0.48972323686328617
+        },
+        {
+          "threshold": 0.1,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.43383783783783786,
+          "macro_f1": 0.4906801175571028
+        },
+        {
+          "threshold": 0.11,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.43127027027027026,
+          "macro_f1": 0.4912294662286284
+        },
+        {
+          "threshold": 0.12,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.4297837837837838,
+          "macro_f1": 0.4915660081921095
+        },
+        {
+          "threshold": 0.13,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.42864864864864866,
+          "macro_f1": 0.4918333925333712
+        },
+        {
+          "threshold": 0.14,
+          "detection_rate": 1.0,
+          "false_alarm_rate": 0.42745945945945946,
+          "macro_f1": 0.4921511097230348
+        },
+        {
+          "threshold": 0.15,
+          "detection_rate": 0.9999779405276625,
+          "false_alarm_rate": 0.4267837837837838,
+          "macro_f1": 0.492292915879183
+        },
+        {
+          "threshold": 0.16,
+          "detection_rate": 0.9999779405276625,
+          "false_alarm_rate": 0.4261891891891892,
+          "macro_f1": 0.49239421504888503
+        },
+        {
+          "threshold": 0.17,
+          "detection_rate": 0.9999558810553252,
+          "false_alarm_rate": 0.42567567567567566,
+          "macro_f1": 0.492472257299049
+        },
+        {
+          "threshold": 0.18,
+          "detection_rate": 0.9999558810553252,
+          "false_alarm_rate": 0.4251081081081081,
+          "macro_f1": 0.49256352124969
+        },
+        {
+          "threshold": 0.19,
+          "detection_rate": 0.9999558810553252,
+          "false_alarm_rate": 0.4245405405405405,
+          "macro_f1": 0.49266050098817243
+        },
+        {
+          "threshold": 0.2,
+          "detection_rate": 0.9998897026383129,
+          "false_alarm_rate": 0.42424324324324325,
+          "macro_f1": 0.49268681029701955
+        },
+        {
+          "threshold": 0.21,
+          "detection_rate": 0.9998897026383129,
+          "false_alarm_rate": 0.4237027027027027,
+          "macro_f1": 0.49276768582233677
+        },
+        {
+          "threshold": 0.22,
+          "detection_rate": 0.9998676431659754,
+          "false_alarm_rate": 0.4233243243243243,
+          "macro_f1": 0.4928197978122544
+        },
+        {
+          "threshold": 0.23,
+          "detection_rate": 0.9998235242213006,
+          "false_alarm_rate": 0.4227837837837838,
+          "macro_f1": 0.49288430552464213
+        },
+        {
+          "threshold": 0.24,
+          "detection_rate": 0.9998235242213006,
+          "false_alarm_rate": 0.4224054054054054,
+          "macro_f1": 0.4929490884300217
+        },
+        {
+          "threshold": 0.25,
+          "detection_rate": 0.9998014647489633,
+          "false_alarm_rate": 0.42202702702702705,
+          "macro_f1": 0.4929928408671815
+        },
+        {
+          "threshold": 0.26,
+          "detection_rate": 0.9997794052766258,
+          "false_alarm_rate": 0.42143243243243245,
+          "macro_f1": 0.4930679550954564
+        },
+        {
+          "threshold": 0.27,
+          "detection_rate": 0.999735286331951,
+          "false_alarm_rate": 0.4197297297297297,
+          "macro_f1": 0.49334413116165193
+        },
+        {
+          "threshold": 0.28,
+          "detection_rate": 0.999735286331951,
+          "false_alarm_rate": 0.41883783783783785,
+          "macro_f1": 0.4934759611046865
+        },
+        {
+          "threshold": 0.29,
+          "detection_rate": 0.9996691079149387,
+          "false_alarm_rate": 0.41767567567567565,
+          "macro_f1": 0.4936098911950362
+        },
+        {
+          "threshold": 0.3,
+          "detection_rate": 0.999580870025589,
+          "false_alarm_rate": 0.4165675675675676,
+          "macro_f1": 0.4937331934279287
+        },
+        {
+          "threshold": 0.31,
+          "detection_rate": 0.9995588105532516,
+          "false_alarm_rate": 0.4157837837837838,
+          "macro_f1": 0.4938356342244866
+        },
+        {
+          "threshold": 0.32,
+          "detection_rate": 0.9994926321362393,
+          "false_alarm_rate": 0.41464864864864864,
+          "macro_f1": 0.49396381230309033
+        },
+        {
+          "threshold": 0.33,
+          "detection_rate": 0.9994485131915645,
+          "false_alarm_rate": 0.4131081081081081,
+          "macro_f1": 0.4941759425355944
+        },
+        {
+          "threshold": 0.34,
+          "detection_rate": 0.9994485131915645,
+          "false_alarm_rate": 0.4113243243243243,
+          "macro_f1": 0.49442956921647807
+        },
+        {
+          "threshold": 0.35,
+          "detection_rate": 0.9994043942468896,
+          "false_alarm_rate": 0.4092972972972973,
+          "macro_f1": 0.49469192186504624
+        },
+        {
+          "threshold": 0.36,
+          "detection_rate": 0.9990735021618283,
+          "false_alarm_rate": 0.40737837837837837,
+          "macro_f1": 0.4948418961432335
+        },
+        {
+          "threshold": 0.37,
+          "detection_rate": 0.9988970263831289,
+          "false_alarm_rate": 0.40494594594594596,
+          "macro_f1": 0.49511100731475477
+        },
+        {
+          "threshold": 0.38,
+          "detection_rate": 0.9986764316597547,
+          "false_alarm_rate": 0.4028108108108108,
+          "macro_f1": 0.4953293603540458
+        },
+        {
+          "threshold": 0.39,
+          "detection_rate": 0.9985661342980676,
+          "false_alarm_rate": 0.3999189189189189,
+          "macro_f1": 0.4956944595681622
+        },
+        {
+          "threshold": 0.4,
+          "detection_rate": 0.9984117179917057,
+          "false_alarm_rate": 0.39705405405405403,
+          "macro_f1": 0.4960307070941933
+        },
+        {
+          "threshold": 0.41,
+          "detection_rate": 0.9981249448513192,
+          "false_alarm_rate": 0.3936756756756757,
+          "macro_f1": 0.4963915720593852
+        },
+        {
+          "threshold": 0.42,
+          "detection_rate": 0.9978381717109327,
+          "false_alarm_rate": 0.3904864864864865,
+          "macro_f1": 0.4967141645963977
+        },
+        {
+          "threshold": 0.43,
+          "detection_rate": 0.9975734580428837,
+          "false_alarm_rate": 0.3870810810810811,
+          "macro_f1": 0.49707000133702317
+        },
+        {
+          "threshold": 0.44,
+          "detection_rate": 0.9971322685961351,
+          "false_alarm_rate": 0.3834864864864865,
+          "macro_f1": 0.49738186370268933
+        },
+        {
+          "threshold": 0.45,
+          "detection_rate": 0.9969337333450984,
+          "false_alarm_rate": 0.37935135135135134,
+          "macro_f1": 0.4978725667706355
+        },
+        {
+          "threshold": 0.46,
+          "detection_rate": 0.9964043060090003,
+          "false_alarm_rate": 0.3755675675675676,
+          "macro_f1": 0.4981805115091976
+        },
+        {
+          "threshold": 0.47,
+          "detection_rate": 0.9958969381452396,
+          "false_alarm_rate": 0.3706216216216216,
+          "macro_f1": 0.4986571105732979
+        },
+        {
+          "threshold": 0.48,
+          "detection_rate": 0.995235153975117,
+          "false_alarm_rate": 0.3666216216216216,
+          "macro_f1": 0.4989265209451135
+        },
+        {
+          "threshold": 0.49,
+          "detection_rate": 0.9947719050560311,
+          "false_alarm_rate": 0.3619189189189189,
+          "macro_f1": 0.4993877048386642
+        },
+        {
+          "threshold": 0.5,
+          "detection_rate": 0.9941542398305833,
+          "false_alarm_rate": 0.3565945945945946,
+          "macro_f1": 0.4998485246947224
+        },
+        {
+          "threshold": 0.51,
+          "detection_rate": 0.9937130503838348,
+          "false_alarm_rate": 0.35094594594594597,
+          "macro_f1": 0.5004247508900241
+        },
+        {
+          "threshold": 0.52,
+          "detection_rate": 0.9930512662137122,
+          "false_alarm_rate": 0.34494594594594596,
+          "macro_f1": 0.5009878487565806
+        },
+        {
+          "threshold": 0.53,
+          "detection_rate": 0.9923233036265773,
+          "false_alarm_rate": 0.3386216216216216,
+          "macro_f1": 0.5015440999482255
+        },
+        {
+          "threshold": 0.54,
+          "detection_rate": 0.9913306273713933,
+          "false_alarm_rate": 0.332054054054054,
+          "macro_f1": 0.5020234171667173
+        },
+        {
+          "threshold": 0.55,
+          "detection_rate": 0.9907350216182829,
+          "false_alarm_rate": 0.32491891891891894,
+          "macro_f1": 0.5027353036444335
+        },
+        {
+          "threshold": 0.56,
+          "detection_rate": 0.9895217506397247,
+          "false_alarm_rate": 0.3178108108108108,
+          "macro_f1": 0.5031553465826424
+        },
+        {
+          "threshold": 0.57,
+          "detection_rate": 0.9889040854142769,
+          "false_alarm_rate": 0.3107837837837838,
+          "macro_f1": 0.5038364060425957
+        },
+        {
+          "threshold": 0.58,
+          "detection_rate": 0.988176122827142,
+          "false_alarm_rate": 0.3037837837837838,
+          "macro_f1": 0.5044522715294617
+        },
+        {
+          "threshold": 0.59,
+          "detection_rate": 0.9868746139592341,
+          "false_alarm_rate": 0.29564864864864865,
+          "macro_f1": 0.5049702918139612
+        },
+        {
+          "threshold": 0.6,
+          "detection_rate": 0.9856834024530133,
+          "false_alarm_rate": 0.28662162162162164,
+          "macro_f1": 0.5056938238684976
+        },
+        {
+          "threshold": 0.61,
+          "detection_rate": 0.98451425041913,
+          "false_alarm_rate": 0.27859459459459457,
+          "macro_f1": 0.5064112892008781
+        },
+        {
+          "threshold": 0.62,
+          "detection_rate": 0.9834112768022589,
+          "false_alarm_rate": 0.2705135135135135,
+          "macro_f1": 0.5071032858818201
+        },
+        {
+          "threshold": 0.63,
+          "detection_rate": 0.9819112326833143,
+          "false_alarm_rate": 0.2615945945945946,
+          "macro_f1": 0.5076739806245322
+        },
+        {
+          "threshold": 0.64,
+          "detection_rate": 0.9805656048707315,
+          "false_alarm_rate": 0.2527837837837838,
+          "macro_f1": 0.5083661778853635
+        },
+        {
+          "threshold": 0.65,
+          "detection_rate": 0.9790214418071119,
+          "false_alarm_rate": 0.244,
+          "macro_f1": 0.5089208901513195
+        },
+        {
+          "threshold": 0.66,
+          "detection_rate": 0.977344921909468,
+          "false_alarm_rate": 0.23591891891891892,
+          "macro_f1": 0.5093202678169978
+        },
+        {
+          "threshold": 0.67,
+          "detection_rate": 0.9757566399011736,
+          "false_alarm_rate": 0.2264054054054054,
+          "macro_f1": 0.5099358645452202
+        },
+        {
+          "threshold": 0.68,
+          "detection_rate": 0.9745213094502779,
+          "false_alarm_rate": 0.2181081081081081,
+          "macro_f1": 0.5105789637562473
+        },
+        {
+          "threshold": 0.69,
+          "detection_rate": 0.9725580164122474,
+          "false_alarm_rate": 0.2092972972972973,
+          "macro_f1": 0.5108975196008015
+        },
+        {
+          "threshold": 0.7,
+          "detection_rate": 0.971124150710315,
+          "false_alarm_rate": 0.20037837837837838,
+          "macro_f1": 0.5115883850363478
+        },
+        {
+          "threshold": 0.71,
+          "detection_rate": 0.9691829171446219,
+          "false_alarm_rate": 0.19113513513513514,
+          "macro_f1": 0.5120722890604459
+        },
+        {
+          "threshold": 0.72,
+          "detection_rate": 0.9674402188299656,
+          "false_alarm_rate": 0.18397297297297296,
+          "macro_f1": 0.5123341921185556
+        },
+        {
+          "threshold": 0.73,
+          "detection_rate": 0.9656975205153093,
+          "false_alarm_rate": 0.17513513513513512,
+          "macro_f1": 0.5128183159576649
+        },
+        {
+          "threshold": 0.74,
+          "detection_rate": 0.9638004058942911,
+          "false_alarm_rate": 0.16635135135135135,
+          "macro_f1": 0.5132460369876861
+        },
+        {
+          "threshold": 0.75,
+          "detection_rate": 0.9612635665754875,
+          "false_alarm_rate": 0.15816216216216217,
+          "macro_f1": 0.513271858410005
+        },
+        {
+          "threshold": 0.76,
+          "detection_rate": 0.9592340951204448,
+          "false_alarm_rate": 0.1494864864864865,
+          "macro_f1": 0.5137401222080147
+        },
+        {
+          "threshold": 0.77,
+          "detection_rate": 0.9571605047207271,
+          "false_alarm_rate": 0.14151351351351352,
+          "macro_f1": 0.5139384914803755
+        },
+        {
+          "threshold": 0.78,
+          "detection_rate": 0.954800141180623,
+          "false_alarm_rate": 0.13389189189189188,
+          "macro_f1": 0.5141507337182587
+        },
+        {
+          "threshold": 0.79,
+          "detection_rate": 0.9524397776405188,
+          "false_alarm_rate": 0.12735135135135134,
+          "macro_f1": 0.514383481425736
+        },
+        {
+          "threshold": 0.8,
+          "detection_rate": 0.9496161651813289,
+          "false_alarm_rate": 0.11981081081081081,
+          "macro_f1": 0.5146897484527884
+        },
+        {
+          "threshold": 0.81,
+          "detection_rate": 0.946902850083826,
+          "false_alarm_rate": 0.11302702702702702,
+          "macro_f1": 0.515008514955939
+        },
+        {
+          "threshold": 0.82,
+          "detection_rate": 0.9433733345098385,
+          "false_alarm_rate": 0.10413513513513513,
+          "macro_f1": 0.5152539461167456
+        },
+        {
+          "threshold": 0.83,
+          "detection_rate": 0.9387408453189799,
+          "false_alarm_rate": 0.09618918918918919,
+          "macro_f1": 0.5149943158363328
+        },
+        {
+          "threshold": 0.84,
+          "detection_rate": 0.9330053825112503,
+          "false_alarm_rate": 0.08910810810810811,
+          "macro_f1": 0.5145161987133762
+        },
+        {
+          "threshold": 0.85,
+          "detection_rate": 0.9260566487249625,
+          "false_alarm_rate": 0.08113513513513514,
+          "macro_f1": 0.5139342657492679
+        },
+        {
+          "threshold": 0.86,
+          "detection_rate": 0.9196814612194476,
+          "false_alarm_rate": 0.07237837837837838,
+          "macro_f1": 0.5141407485496468
+        },
+        {
+          "threshold": 0.87,
+          "detection_rate": 0.9106370775611048,
+          "false_alarm_rate": 0.06405405405405405,
+          "macro_f1": 0.5134853584092187
+        },
+        {
+          "threshold": 0.88,
+          "detection_rate": 0.9022103591282097,
+          "false_alarm_rate": 0.05440540540540541,
+          "macro_f1": 0.5137634485602168
+        },
+        {
+          "threshold": 0.89,
+          "detection_rate": 0.8930997970528545,
+          "false_alarm_rate": 0.04524324324324324,
+          "macro_f1": 0.5137735861409094
+        },
+        {
+          "threshold": 0.9,
+          "detection_rate": 0.8851142680667079,
+          "false_alarm_rate": 0.03694594594594595,
+          "macro_f1": 0.513166004836904
+        },
+        {
+          "threshold": 0.91,
+          "detection_rate": 0.876599311744463,
+          "false_alarm_rate": 0.02991891891891892,
+          "macro_f1": 0.5109132827265828
+        },
+        {
+          "threshold": 0.92,
+          "detection_rate": 0.8693638048177887,
+          "false_alarm_rate": 0.023432432432432433,
+          "macro_f1": 0.5097113569721492
+        },
+        {
+          "threshold": 0.93,
+          "detection_rate": 0.8610694432189182,
+          "false_alarm_rate": 0.017297297297297298,
+          "macro_f1": 0.5070558579175571
+        },
+        {
+          "threshold": 0.94,
+          "detection_rate": 0.8495543986587841,
+          "false_alarm_rate": 0.011945945945945946,
+          "macro_f1": 0.5037488608702313
+        },
+        {
+          "threshold": 0.95,
+          "detection_rate": 0.8377525809582634,
+          "false_alarm_rate": 0.008243243243243244,
+          "macro_f1": 0.5000711952132553
+        },
+        {
+          "threshold": 0.96,
+          "detection_rate": 0.8237668754963381,
+          "false_alarm_rate": 0.00527027027027027,
+          "macro_f1": 0.49323717252351784
+        },
+        {
+          "threshold": 0.97,
+          "detection_rate": 0.8015971057972293,
+          "false_alarm_rate": 0.0034594594594594594,
+          "macro_f1": 0.4825725003632975
+        },
+        {
+          "threshold": 0.98,
+          "detection_rate": 0.765066619606459,
+          "false_alarm_rate": 0.002027027027027027,
+          "macro_f1": 0.4700209837747843
+        },
+        {
+          "threshold": 0.99,
+          "detection_rate": 0.6689755581046501,
+          "false_alarm_rate": 0.0008108108108108108,
+          "macro_f1": 0.41962332926184265
+        }
+      ],
+      "test_default": {
+        "macro_f1": 0.5017416699365367,
+        "detection_rate": 0.9912423894820436,
+        "false_alarm_rate": 0.33683783783783783,
+        "accuracy": 0.71674440071904
+      },
+      "test_at_chosen": {
+        "macro_f1": 0.513271858410005,
+        "detection_rate": 0.9612635665754875,
+        "false_alarm_rate": 0.15816216216216217,
+        "accuracy": 0.7815187290482437
+      }
+    }
+  }
+}
