@@ -1,0 +1,574 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 7
+/Kids [ 4 0 R 9 0 R 11 0 R 13 0 R 15 0 R 18 0 R 21 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 960 540 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+/Contents 8 0 R
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+>>
+endobj
+7 0 obj
+<<
+/Length 1696
+>>
+stream
+0.969 0.976 0.988 rg 0 0 960 540 re f
+0.094 0.349 0.651 rg 0 533 960 7 re f
+BT /F2 13 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 497 Tm (FINAL COURSE PROJECT  /  FALL 2026) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 445 Tm (Detecting network attacks) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 410 Tm (Machine learning on the UNSW-NB15 intrusion-detection benchmark) Tj ET
+0.843 0.882 0.929 rg 48 39 864 1 re f
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 19 Tm (Gift Chapfuradombo  |  CSCI 6660  |  University of New Haven) Tj ET
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 878 19 Tm (1 / 7) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 335 Tm (A model can catch most attacks) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 291 Tm (and still overwhelm analysts.) Tj ET
+BT /F1 19 Tf 0.294 0.380 0.475 rg 1 0 0 1 50 243 Tm (I compared three classifiers and tested whether an alert threshold) Tj ET
+BT /F1 19 Tf 0.294 0.380 0.475 rg 1 0 0 1 50 218 Tm (could cut false alarms without giving up too much detection.) Tj ET
+0.071 0.149 0.259 rg 590 116 322 245 re f
+0.843 0.882 0.929 rg 590 116 322 1 re f
+BT /F2 13 Tf 0.663 0.820 1.000 rg 1 0 0 1 615 322 Tm (BEST OVERALL MODEL) Tj ET
+BT /F2 30 Tf 1.000 1.000 1.000 rg 1 0 0 1 615 271 Tm (Random Forest) Tj ET
+BT /F1 23 Tf 1.000 1.000 1.000 rg 1 0 0 1 615 232 Tm (0.502 macro-F1) Tj ET
+BT /F1 16 Tf 0.769 0.839 0.922 rg 1 0 0 1 615 191 Tm (Before alert thresholding,) Tj ET
+BT /F1 16 Tf 0.769 0.839 0.922 rg 1 0 0 1 615 168 Tm (on the held-out test set.) Tj ET
+BT /F2 19 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 91 Tm (Gift Chapfuradombo) Tj ET
+BT /F1 14 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 68 Tm (Individual project  |  December 2026) Tj ET
+
+endstream
+endobj
+8 0 obj
+<<
+/Length 1675
+>>
+stream
+0.969 0.976 0.988 rg 0 0 960 540 re f
+0.094 0.349 0.651 rg 0 533 960 7 re f
+BT /F2 13 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 497 Tm (FINAL COURSE PROJECT  /  FALL 2026) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 445 Tm (Detecting network attacks) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 410 Tm (Machine learning on the UNSW-NB15 intrusion-detection benchmark) Tj ET
+0.843 0.882 0.929 rg 48 39 864 1 re f
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 19 Tm (Gift Chapfuradombo  |  CSCI 6660  |  University of New Haven) Tj ET
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 878 19 Tm (1 / 7) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 335 Tm (A model can catch most attacks) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 291 Tm (and still overwhelm analysts.) Tj ET
+BT /F1 19 Tf 0.294 0.380 0.475 rg 1 0 0 1 50 243 Tm (I compared three classifiers and tested a threshold) Tj ET
+BT /F1 19 Tf 0.294 0.380 0.475 rg 1 0 0 1 50 218 Tm (to cut false alarms without losing too much detection.) Tj ET
+0.071 0.149 0.259 rg 590 116 322 245 re f
+0.843 0.882 0.929 rg 590 116 322 1 re f
+BT /F2 13 Tf 0.663 0.820 1.000 rg 1 0 0 1 615 322 Tm (BEST OVERALL MODEL) Tj ET
+BT /F2 30 Tf 1.000 1.000 1.000 rg 1 0 0 1 615 271 Tm (Random Forest) Tj ET
+BT /F1 23 Tf 1.000 1.000 1.000 rg 1 0 0 1 615 232 Tm (0.502 macro-F1) Tj ET
+BT /F1 16 Tf 0.769 0.839 0.922 rg 1 0 0 1 615 191 Tm (Before alert thresholding,) Tj ET
+BT /F1 16 Tf 0.769 0.839 0.922 rg 1 0 0 1 615 168 Tm (on the held-out test set.) Tj ET
+BT /F2 19 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 91 Tm (Gift Chapfuradombo) Tj ET
+BT /F1 14 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 68 Tm (Individual project  |  December 2026) Tj ET
+
+endstream
+endobj
+9 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 960 540 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+/Contents 10 0 R
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 2594
+>>
+stream
+0.969 0.976 0.988 rg 0 0 960 540 re f
+0.094 0.349 0.651 rg 0 533 960 7 re f
+BT /F2 13 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 497 Tm (01  /  PROBLEM & DATA) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 445 Tm (Accuracy can hide rare attacks) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 410 Tm (Classify each network flow as normal or one of nine attack types.) Tj ET
+0.843 0.882 0.929 rg 48 39 864 1 re f
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 19 Tm (Gift Chapfuradombo  |  CSCI 6660  |  University of New Haven) Tj ET
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 878 19 Tm (2 / 7) Tj ET
+1.000 1.000 1.000 rg 48 119 572 252 re f
+0.843 0.882 0.929 rg 48 119 572 1 re f
+BT /F2 20 Tf 0.071 0.149 0.259 rg 1 0 0 1 70 339 Tm (Training examples by selected class) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 70 295 Tm (Normal) Tj ET
+0.898 0.937 0.980 rg 179 295 317 14 re f
+0.094 0.349 0.651 rg 179 295 317 14 re f
+BT /F2 14 Tf 0.071 0.149 0.259 rg 1 0 0 1 514 296 Tm (56,000) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 70 261 Tm (Generic) Tj ET
+0.898 0.937 0.980 rg 179 261 317 14 re f
+0.094 0.349 0.651 rg 179 261 226.42857142857142 14 re f
+BT /F2 14 Tf 0.071 0.149 0.259 rg 1 0 0 1 514 262 Tm (40,000) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 70 227 Tm (Backdoor) Tj ET
+0.898 0.937 0.980 rg 179 227 317 14 re f
+0.031 0.467 0.369 rg 179 227 9.883607142857143 14 re f
+BT /F2 14 Tf 0.071 0.149 0.259 rg 1 0 0 1 514 228 Tm (1,746) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 70 193 Tm (Shellcode) Tj ET
+0.898 0.937 0.980 rg 179 193 317 14 re f
+0.031 0.467 0.369 rg 179 193 6.413589285714286 14 re f
+BT /F2 14 Tf 0.071 0.149 0.259 rg 1 0 0 1 514 194 Tm (1,133) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 70 159 Tm (Worms) Tj ET
+0.898 0.937 0.980 rg 179 159 317 14 re f
+0.031 0.467 0.369 rg 179 159 3 14 re f
+BT /F2 14 Tf 0.071 0.149 0.259 rg 1 0 0 1 514 160 Tm (130) Tj ET
+0.898 0.937 0.980 rg 646 119 266 252 re f
+0.843 0.882 0.929 rg 646 119 266 1 re f
+BT /F2 31 Tf 0.071 0.149 0.259 rg 1 0 0 1 670 332 Tm (175,341) Tj ET
+BT /F1 16 Tf 0.122 0.208 0.322 rg 1 0 0 1 670 308 Tm (official training flows) Tj ET
+BT /F2 31 Tf 0.071 0.149 0.259 rg 1 0 0 1 670 259 Tm (82,332) Tj ET
+BT /F1 16 Tf 0.122 0.208 0.322 rg 1 0 0 1 670 235 Tm (held-out test flows) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 670 188 Tm (Macro-F1 weights each) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 670 163 Tm (class equally.) Tj ET
+BT /F1 16 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 84 Tm (Only 130 training flows are Worms. Per-class recall shows whether the model catches them.) Tj ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 960 540 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+/Contents 12 0 R
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 2896
+>>
+stream
+0.969 0.976 0.988 rg 0 0 960 540 re f
+0.094 0.349 0.651 rg 0 533 960 7 re f
+BT /F2 13 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 497 Tm (02  /  METHOD) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 445 Tm (One pipeline, four comparisons) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 410 Tm (Random Forest was added after instructor feedback on the proposal.) Tj ET
+0.843 0.882 0.929 rg 48 39 864 1 re f
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 19 Tm (Gift Chapfuradombo  |  CSCI 6660  |  University of New Haven) Tj ET
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 878 19 Tm (3 / 7) Tj ET
+0.898 0.937 0.980 rg 48 268 207 103 re f
+0.843 0.882 0.929 rg 48 268 207 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 62 341 Tm (1  Hold out) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 62 314 Tm (Keep 10% of training) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 62 295 Tm (for validation.) Tj ET
+0.898 0.937 0.980 rg 267 268 207 103 re f
+0.843 0.882 0.929 rg 267 268 207 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 281 341 Tm (2  Encode) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 281 314 Tm (One-hot encode protocol,) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 281 295 Tm (service and state.) Tj ET
+0.898 0.937 0.980 rg 486 268 207 103 re f
+0.843 0.882 0.929 rg 486 268 207 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 500 341 Tm (3  Transform) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 500 314 Tm (Log-transform skewed) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 500 295 Tm (counts; standardize.) Tj ET
+0.898 0.937 0.980 rg 705 268 207 103 re f
+0.843 0.882 0.929 rg 705 268 207 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 719 341 Tm (4  Evaluate) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 719 314 Tm (Fit on training only;) Tj ET
+BT /F1 14 Tf 0.122 0.208 0.322 rg 1 0 0 1 719 295 Tm (report on official test.) Tj ET
+1.000 1.000 1.000 rg 48 206 864 38 re f
+0.843 0.882 0.929 rg 48 206 864 1 re f
+BT /F2 16 Tf 0.071 0.149 0.259 rg 1 0 0 1 62 219 Tm (Majority class) Tj ET
+BT /F1 16 Tf 0.122 0.208 0.322 rg 1 0 0 1 275 219 Tm (Predicts Normal; baseline for comparison.) Tj ET
+1.000 1.000 1.000 rg 48 164 864 38 re f
+0.843 0.882 0.929 rg 48 164 864 1 re f
+BT /F2 16 Tf 0.071 0.149 0.259 rg 1 0 0 1 62 177 Tm (Logistic regression) Tj ET
+BT /F1 16 Tf 0.122 0.208 0.322 rg 1 0 0 1 275 177 Tm (Linear model with L2 regularization.) Tj ET
+1.000 1.000 1.000 rg 48 122 864 38 re f
+0.843 0.882 0.929 rg 48 122 864 1 re f
+BT /F2 16 Tf 0.071 0.149 0.259 rg 1 0 0 1 62 135 Tm (Neural network) Tj ET
+BT /F1 16 Tf 0.122 0.208 0.322 rg 1 0 0 1 275 135 Tm (Two hidden layers with dropout and early stopping.) Tj ET
+1.000 1.000 1.000 rg 48 80 864 38 re f
+0.843 0.882 0.929 rg 48 80 864 1 re f
+BT /F2 16 Tf 0.071 0.149 0.259 rg 1 0 0 1 62 93 Tm (Random Forest) Tj ET
+BT /F1 16 Tf 0.122 0.208 0.322 rg 1 0 0 1 275 93 Tm (150 trees; at least three flows per leaf.) Tj ET
+
+endstream
+endobj
+13 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 960 540 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+/Contents 14 0 R
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 2783
+>>
+stream
+0.969 0.976 0.988 rg 0 0 960 540 re f
+0.094 0.349 0.651 rg 0 533 960 7 re f
+BT /F2 13 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 497 Tm (03  /  MODEL RESULTS) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 445 Tm (Random Forest led on macro-F1) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 410 Tm (Results before thresholding, on all 82,332 held-out test flows.) Tj ET
+0.843 0.882 0.929 rg 48 39 864 1 re f
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 19 Tm (Gift Chapfuradombo  |  CSCI 6660  |  University of New Haven) Tj ET
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 878 19 Tm (4 / 7) Tj ET
+1.000 1.000 1.000 rg 48 122 864 254 re f
+0.843 0.882 0.929 rg 48 122 864 1 re f
+0.071 0.149 0.259 rg 48 334 864 42 re f
+BT /F2 15 Tf 1.000 1.000 1.000 rg 1 0 0 1 64 349 Tm (Model) Tj ET
+BT /F2 15 Tf 1.000 1.000 1.000 rg 1 0 0 1 321 349 Tm (Macro-F1) Tj ET
+BT /F2 15 Tf 1.000 1.000 1.000 rg 1 0 0 1 447 349 Tm (Accuracy) Tj ET
+BT /F2 15 Tf 1.000 1.000 1.000 rg 1 0 0 1 577 349 Tm (Detection) Tj ET
+BT /F2 15 Tf 1.000 1.000 1.000 rg 1 0 0 1 733 349 Tm (False alarms) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 304 Tm (Majority class) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 321 304 Tm (0.062) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 447 304 Tm (44.9%) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 577 304 Tm (0.0%) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 733 304 Tm (0.0%) Tj ET
+0.843 0.882 0.929 rg 48 285 864 1 re f
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 256 Tm (Logistic regression) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 321 256 Tm (0.429) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 447 256 Tm (68.1%) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 577 256 Tm (98.7%) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 733 256 Tm (40.6%) Tj ET
+0.843 0.882 0.929 rg 48 237 864 1 re f
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 208 Tm (Neural network) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 321 208 Tm (0.457) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 447 208 Tm (69.8%) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 577 208 Tm (99.6%) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 733 208 Tm (40.0%) Tj ET
+0.843 0.882 0.929 rg 48 189 864 1 re f
+0.867 0.957 0.925 rg 48 142 864 47 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 160 Tm (Random Forest) Tj ET
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 321 160 Tm (0.502) Tj ET
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 447 160 Tm (71.7%) Tj ET
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 577 160 Tm (99.1%) Tj ET
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 733 160 Tm (33.7%) Tj ET
+0.843 0.882 0.929 rg 48 141 864 1 re f
+BT /F1 16 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 88 Tm (The forest also led on macro-F1 across five runs: mean 0.499, standard deviation 0.002.) Tj ET
+
+endstream
+endobj
+15 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 960 540 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+/Contents 17 0 R
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 2905
+>>
+stream
+0.969 0.976 0.988 rg 0 0 960 540 re f
+0.094 0.349 0.651 rg 0 533 960 7 re f
+BT /F2 13 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 497 Tm (04  /  PER-CLASS RECALL) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 445 Tm (Which attacks did each model miss?) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 410 Tm (Random Forest caught more Shellcode and Worms, but the neural network led on DoS.) Tj ET
+0.843 0.882 0.929 rg 48 39 864 1 re f
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 19 Tm (Gift Chapfuradombo  |  CSCI 6660  |  University of New Haven) Tj ET
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 878 19 Tm (5 / 7) Tj ET
+1.000 1.000 1.000 rg 48 108 864 267 re f
+0.843 0.882 0.929 rg 48 108 864 1 re f
+0.071 0.149 0.259 rg 48 336 864 39 re f
+BT /F2 16 Tf 1.000 1.000 1.000 rg 1 0 0 1 64 350 Tm (Attack class) Tj ET
+BT /F2 16 Tf 1.000 1.000 1.000 rg 1 0 0 1 270 350 Tm (Logistic regression) Tj ET
+BT /F2 16 Tf 1.000 1.000 1.000 rg 1 0 0 1 475 350 Tm (Neural network) Tj ET
+BT /F2 16 Tf 1.000 1.000 1.000 rg 1 0 0 1 675 350 Tm (Random Forest) Tj ET
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 310 Tm (Shellcode) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 270 310 Tm (44%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 475 310 Tm (72%) Tj ET
+0.867 0.957 0.925 rg 668 302 125 28 re f
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 675 310 Tm (90%) Tj ET
+0.843 0.882 0.929 rg 48 293 864 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 267 Tm (Worms) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 270 267 Tm (16%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 475 267 Tm (16%) Tj ET
+0.867 0.957 0.925 rg 668 259 125 28 re f
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 675 267 Tm (52%) Tj ET
+0.843 0.882 0.929 rg 48 250 864 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 224 Tm (DoS) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 270 224 Tm (56%) Tj ET
+0.867 0.957 0.925 rg 468 216 125 28 re f
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 475 224 Tm (63%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 675 224 Tm (38%) Tj ET
+0.843 0.882 0.929 rg 48 207 864 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 181 Tm (Analysis) Tj ET
+0.867 0.957 0.925 rg 263 173 125 28 re f
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 270 181 Tm (52%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 475 181 Tm (0%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 675 181 Tm (1%) Tj ET
+0.843 0.882 0.929 rg 48 164 864 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 138 Tm (Backdoor) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 270 138 Tm (0%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 475 138 Tm (4%) Tj ET
+0.867 0.957 0.925 rg 668 130 125 28 re f
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 675 138 Tm (14%) Tj ET
+0.843 0.882 0.929 rg 48 121 864 1 re f
+BT /F1 16 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 84 Tm (Backdoor and Analysis remain weak spots. A high overall detection rate hides those misses.) Tj ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Length 2875
+>>
+stream
+0.969 0.976 0.988 rg 0 0 960 540 re f
+0.094 0.349 0.651 rg 0 533 960 7 re f
+BT /F2 13 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 497 Tm (04  /  PER-CLASS RECALL) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 445 Tm (Which attacks did each model miss?) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 410 Tm (Random Forest caught more Shellcode and Worms, but the neural network led on DoS.) Tj ET
+0.843 0.882 0.929 rg 48 39 864 1 re f
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 19 Tm (Gift Chapfuradombo  |  CSCI 6660  |  University of New Haven) Tj ET
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 878 19 Tm (5 / 7) Tj ET
+1.000 1.000 1.000 rg 48 108 864 267 re f
+0.843 0.882 0.929 rg 48 108 864 1 re f
+0.071 0.149 0.259 rg 48 336 864 39 re f
+BT /F2 16 Tf 1.000 1.000 1.000 rg 1 0 0 1 64 350 Tm (Attack class) Tj ET
+BT /F2 16 Tf 1.000 1.000 1.000 rg 1 0 0 1 270 350 Tm (Logistic regression) Tj ET
+BT /F2 16 Tf 1.000 1.000 1.000 rg 1 0 0 1 475 350 Tm (Neural network) Tj ET
+BT /F2 16 Tf 1.000 1.000 1.000 rg 1 0 0 1 675 350 Tm (Random Forest) Tj ET
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 310 Tm (Shellcode) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 270 310 Tm (44%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 475 310 Tm (72%) Tj ET
+0.867 0.957 0.925 rg 668 302 125 28 re f
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 675 310 Tm (90%) Tj ET
+0.843 0.882 0.929 rg 48 293 864 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 267 Tm (Worms) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 270 267 Tm (16%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 475 267 Tm (16%) Tj ET
+0.867 0.957 0.925 rg 668 259 125 28 re f
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 675 267 Tm (52%) Tj ET
+0.843 0.882 0.929 rg 48 250 864 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 224 Tm (DoS) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 270 224 Tm (56%) Tj ET
+0.867 0.957 0.925 rg 468 216 125 28 re f
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 475 224 Tm (63%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 675 224 Tm (38%) Tj ET
+0.843 0.882 0.929 rg 48 207 864 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 181 Tm (Analysis) Tj ET
+0.867 0.957 0.925 rg 263 173 125 28 re f
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 270 181 Tm (52%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 475 181 Tm (0%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 675 181 Tm (1%) Tj ET
+0.843 0.882 0.929 rg 48 164 864 1 re f
+BT /F2 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 138 Tm (Backdoor) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 270 138 Tm (0%) Tj ET
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 475 138 Tm (4%) Tj ET
+0.867 0.957 0.925 rg 668 130 125 28 re f
+BT /F1 17 Tf 0.122 0.208 0.322 rg 1 0 0 1 675 138 Tm (14%) Tj ET
+0.843 0.882 0.929 rg 48 121 864 1 re f
+BT /F1 16 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 84 Tm (Random Forest still misses most Backdoor and Analysis flows.) Tj ET
+
+endstream
+endobj
+18 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 960 540 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+/Contents 20 0 R
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Length 1708
+>>
+stream
+0.969 0.976 0.988 rg 0 0 960 540 re f
+0.094 0.349 0.651 rg 0 533 960 7 re f
+BT /F2 13 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 497 Tm (05  /  ALERT THRESHOLD) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 445 Tm (Fewer false alarms, with a trade-off) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 410 Tm (Random Forest alert threshold: 0.75, selected on validation data, then applied to the test set.) Tj ET
+0.843 0.882 0.929 rg 48 39 864 1 re f
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 19 Tm (Gift Chapfuradombo  |  CSCI 6660  |  University of New Haven) Tj ET
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 878 19 Tm (6 / 7) Tj ET
+0.867 0.957 0.925 rg 48 169 414 204 re f
+0.843 0.882 0.929 rg 48 169 414 1 re f
+BT /F2 14 Tf 0.031 0.467 0.369 rg 1 0 0 1 70 338 Tm (FALSE ALARM RATE) Tj ET
+BT /F2 32 Tf 0.071 0.149 0.259 rg 1 0 0 1 70 282 Tm (33.7%  >  15.8%) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 70 240 Tm (17.9 percentage points fewer) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 70 215 Tm (normal flows flagged as attacks.) Tj ET
+0.898 0.937 0.980 rg 486 169 426 204 re f
+0.843 0.882 0.929 rg 486 169 426 1 re f
+BT /F2 14 Tf 0.094 0.349 0.651 rg 1 0 0 1 508 338 Tm (ATTACK DETECTION RATE) Tj ET
+BT /F2 32 Tf 0.071 0.149 0.259 rg 1 0 0 1 508 282 Tm (99.1%  >  96.1%) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 508 240 Tm (3.0 percentage points fewer) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 508 215 Tm (actual attack flows caught.) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 127 Tm (Alert when 1 minus P\(Normal\) is at least 0.75.) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 99 Tm (Even at the tuned threshold, roughly 1 in 6 normal flows is flagged.) Tj ET
+
+endstream
+endobj
+20 0 obj
+<<
+/Length 1706
+>>
+stream
+0.969 0.976 0.988 rg 0 0 960 540 re f
+0.094 0.349 0.651 rg 0 533 960 7 re f
+BT /F2 13 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 497 Tm (05  /  ALERT THRESHOLD) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 445 Tm (Fewer false alarms, with a trade-off) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 410 Tm (Random Forest alert threshold: 0.75, selected on validation data, then applied to the test set.) Tj ET
+0.843 0.882 0.929 rg 48 39 864 1 re f
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 19 Tm (Gift Chapfuradombo  |  CSCI 6660  |  University of New Haven) Tj ET
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 878 19 Tm (6 / 7) Tj ET
+0.867 0.957 0.925 rg 48 169 414 204 re f
+0.843 0.882 0.929 rg 48 169 414 1 re f
+BT /F2 14 Tf 0.031 0.467 0.369 rg 1 0 0 1 70 338 Tm (FALSE ALARM RATE) Tj ET
+BT /F2 32 Tf 0.071 0.149 0.259 rg 1 0 0 1 70 282 Tm (33.7% to 15.8%) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 70 240 Tm (17.9 percentage points fewer) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 70 215 Tm (normal flows flagged as attacks.) Tj ET
+0.898 0.937 0.980 rg 486 169 426 204 re f
+0.843 0.882 0.929 rg 486 169 426 1 re f
+BT /F2 14 Tf 0.094 0.349 0.651 rg 1 0 0 1 508 338 Tm (ATTACK DETECTION RATE) Tj ET
+BT /F2 32 Tf 0.071 0.149 0.259 rg 1 0 0 1 508 282 Tm (99.1% to 96.1%) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 508 240 Tm (3.0 percentage points fewer) Tj ET
+BT /F1 17 Tf 0.071 0.149 0.259 rg 1 0 0 1 508 215 Tm (actual attack flows caught.) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 127 Tm (Alert when 1 minus P\(Normal\) is at least 0.75.) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 99 Tm (Even at the tuned threshold, roughly 1 in 6 normal flows is flagged.) Tj ET
+
+endstream
+endobj
+21 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 960 540 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+/Contents 22 0 R
+/Parent 2 0 R
+>>
+endobj
+22 0 obj
+<<
+/Length 1739
+>>
+stream
+0.969 0.976 0.988 rg 0 0 960 540 re f
+0.094 0.349 0.651 rg 0 533 960 7 re f
+BT /F2 13 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 497 Tm (06  /  TAKEAWAYS) Tj ET
+BT /F2 35 Tf 0.071 0.149 0.259 rg 1 0 0 1 48 445 Tm (A benchmark, not a production detector) Tj ET
+BT /F1 17 Tf 0.294 0.380 0.475 rg 1 0 0 1 49 410 Tm (The dashboard replays held-out flows. It does not capture live network traffic.) Tj ET
+0.843 0.882 0.929 rg 48 39 864 1 re f
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 19 Tm (Gift Chapfuradombo  |  CSCI 6660  |  University of New Haven) Tj ET
+BT /F1 11 Tf 0.294 0.380 0.475 rg 1 0 0 1 878 19 Tm (7 / 7) Tj ET
+1.000 1.000 1.000 rg 48 308 864 68 re f
+0.843 0.882 0.929 rg 48 308 864 1 re f
+BT /F2 18 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 350 Tm (What worked) Tj ET
+BT /F1 16 Tf 0.294 0.380 0.475 rg 1 0 0 1 64 325 Tm (Random Forest had the best overall macro-F1. Tuning the alert rule cut false alarms.) Tj ET
+1.000 1.000 1.000 rg 48 229 864 68 re f
+0.843 0.882 0.929 rg 48 229 864 1 re f
+BT /F2 18 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 271 Tm (What still needs work) Tj ET
+BT /F1 16 Tf 0.294 0.380 0.475 rg 1 0 0 1 64 246 Tm (Rare classes remain difficult, and performance on new environments is unverified.) Tj ET
+1.000 1.000 1.000 rg 48 150 864 68 re f
+0.843 0.882 0.929 rg 48 150 864 1 re f
+BT /F2 18 Tf 0.071 0.149 0.259 rg 1 0 0 1 64 192 Tm (How to reproduce it) Tj ET
+BT /F1 16 Tf 0.294 0.380 0.475 rg 1 0 0 1 64 167 Tm (Use the GitHub README to train the models, rerun evaluation, and open the dashboard.) Tj ET
+BT /F2 17 Tf 0.094 0.349 0.651 rg 1 0 0 1 48 108 Tm (github.com/giftchaps/unsw-attack-detection) Tj ET
+BT /F1 14 Tf 0.294 0.380 0.475 rg 1 0 0 1 48 72 Tm (Dataset: N. Moustafa and J. Slay, UNSW-NB15, MilCIS 2015.) Tj ET
+
+endstream
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000154 00000 n 
+0000000203 00000 n 
+0000000341 00000 n 
+0000000438 00000 n 
+0000000540 00000 n 
+0000002288 00000 n 
+0000004015 00000 n 
+0000004154 00000 n 
+0000006801 00000 n 
+0000006941 00000 n 
+0000009890 00000 n 
+0000010030 00000 n 
+0000012866 00000 n 
+0000013006 00000 n 
+0000015964 00000 n 
+0000018892 00000 n 
+0000019032 00000 n 
+0000020793 00000 n 
+0000022552 00000 n 
+0000022692 00000 n 
+trailer
+<<
+/Size 23
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+24484
+%%EOF

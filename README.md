@@ -6,7 +6,7 @@ CSCI 6660 Artificial Intelligence · Term project · University of New Haven, Fa
 
 **Video demo:** https://youtu.be/gaI7rd9uGEY?si=fAnYg4rDGEGEj3W-
 
-**Slides:** [`slides/`](slides/)668-`
+**Slides:** [Final presentation (PDF)](UNSW-NB15-Final-Presentation.pdf)
 
 ## Problem and objectives
 
@@ -136,7 +136,7 @@ src/seeds.py        repeat runs, writes results/seeds.json
 data/               dataset CSVs go here (not committed; see data/README.md)
 artifacts/          trained models (created by training, not committed)
 results/            metrics.json, thresholds.json, seeds.json
-slides/             presentation slides (PDF)
+UNSW-NB15-Final-Presentation.pdf  final presentation slides
 ```
 
 ## Credits
@@ -144,4 +144,3 @@ slides/             presentation slides (PDF)
 - **Dataset:** UNSW-NB15, by the UNSW Canberra Cyber Range Lab. N. Moustafa and J. Slay, "UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set)," Military Communications and Information Systems Conference (MilCIS), IEEE, 2015.
 - **Libraries:** NumPy, pandas, scikit-learn, PyTorch, joblib, Streamlit, Altair.
 - **Feedback:** the random forest comparison was added on the course instructor's suggestion.
-
